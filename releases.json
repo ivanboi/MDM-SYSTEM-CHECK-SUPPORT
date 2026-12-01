@@ -63,46 +63,46 @@
       ]
     },
     "linux": {
-      "version": "1.1.10",
-      "build": 46,
-      "tag": "linux-v1.1.10",
-      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.10",
+      "version": "1.1.11",
+      "build": 49,
+      "tag": "linux-v1.1.11",
+      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.11",
       "assets": [
         {
           "name": "MDM-SystemCheck-Linux-x64.AppImage",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.10/MDM-SystemCheck-Linux-x64.AppImage",
-          "size": 10557944,
-          "digest": "sha256:63da47f707c7fada27aea28eebc2ec2f3a285581718a419dd1af852a5406f1ca"
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.11/MDM-SystemCheck-Linux-x64.AppImage",
+          "size": 10578424,
+          "digest": "sha256:9e9c4e1c286560b961cc768d5c299e3b7b90ac66cd0c414c0c5e6ddb6e57970e"
         },
         {
           "name": "MDM-SystemCheck-Linux-x64.deb",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.10/MDM-SystemCheck-Linux-x64.deb",
-          "size": 8916550,
-          "digest": "sha256:a749f00ce8b39625b75bf6e4d717e869d8fa526be7ba0299e7fa5ebb26cc9c37"
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.11/MDM-SystemCheck-Linux-x64.deb",
+          "size": 8932994,
+          "digest": "sha256:f4516c24fc12a2d8bf88cd98659b3c14bd68ad5655fbb3a5fadfc5d4208c8787"
         },
         {
           "name": "MDM-SystemCheck-Linux-x64.tar.gz",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.10/MDM-SystemCheck-Linux-x64.tar.gz",
-          "size": 10788512,
-          "digest": "sha256:648795d533bb7143a7bff762223b0711a7913a215d5acd0365d72a4cce9ad6ab"
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.11/MDM-SystemCheck-Linux-x64.tar.gz",
+          "size": 10805781,
+          "digest": "sha256:aa7f272506093c637356184d5db9f170f8d3dff3d8bc57b28405a9f51f515029"
         },
         {
           "name": "MDM-SystemCheck-public.asc",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.10/MDM-SystemCheck-public.asc",
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.11/MDM-SystemCheck-public.asc",
           "size": 803,
           "digest": "sha256:25092e3de5dd280ec891ea21b40e2484ddc1f95626b1ae3aa2f921de17ccf0d2"
         },
         {
           "name": "SHA256SUMS-linux.txt",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.10/SHA256SUMS-linux.txt",
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.11/SHA256SUMS-linux.txt",
           "size": 296,
-          "digest": "sha256:53cbc233f32b604e39b5deabf0b2c4a953018161530b043f6914f62f62665cf0"
+          "digest": "sha256:de59439a76156a77529d89b720c6c805dc91e4990257d56f0d625dfcd2664b5f"
         },
         {
           "name": "SHA256SUMS-linux.txt.asc",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.10/SHA256SUMS-linux.txt.asc",
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/linux-v1.1.11/SHA256SUMS-linux.txt.asc",
           "size": 228,
-          "digest": "sha256:1c8fd52ca1f7f7dbd48f34f7e00d1a8b288c8a5b96826628bc4f2fce545779ab"
+          "digest": "sha256:e8d914cbc6d3b6ac7a5bb105e6a580f304f19e716b0ee52eadde8b233a7f6b57"
         }
       ]
     }
