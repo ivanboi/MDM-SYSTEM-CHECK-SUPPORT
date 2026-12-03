@@ -23,22 +23,22 @@
       ]
     },
     "windows": {
-      "version": "1.1.11",
-      "build": 49,
-      "tag": "windows-v1.1.11",
-      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11",
+      "version": "1.1.12",
+      "build": 50,
+      "tag": "windows-v1.1.12",
+      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.12",
       "assets": [
         {
           "name": "MDM-SystemCheck-Windows-x64.zip",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/windows-v1.1.11/MDM-SystemCheck-Windows-x64.zip",
-          "size": 13068481,
-          "digest": "sha256:0690772cdf2f7d9f7c5ac092e3ca9d91cfa7544e92cab26f5bb3b4f22905ce0e"
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/windows-v1.1.12/MDM-SystemCheck-Windows-x64.zip",
+          "size": 13061927,
+          "digest": "sha256:2056e5b5c7d52904ca9608d8a1b5999a77f9d8d6bf3d93a17f342ecedea359ad"
         },
         {
           "name": "SHA256SUMS-windows.txt",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/windows-v1.1.11/SHA256SUMS-windows.txt",
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/windows-v1.1.12/SHA256SUMS-windows.txt",
           "size": 99,
-          "digest": "sha256:1f6c547b316d3bbbc48f51afdff88ab374d380ef681c822c4e14df9adb44117b"
+          "digest": "sha256:a6dd62b4e5e81198a2034eaa119043b988af400eeeee6aa978c7ae85a3ec9b54"
         }
       ]
     },
