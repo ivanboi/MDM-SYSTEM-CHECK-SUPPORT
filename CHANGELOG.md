@@ -14,7 +14,7 @@ The public [release manifest](releases.json) matches the published stable assets
 Desktop 1.1.13+51 stable releases are published for Windows, macOS and Linux. They include the updated shared interface and diagnostic navigation; VirusTotal opens through the system browser on desktop. Play Integrity remains Android-only. The signed network catalogue remains independent at v9 (522 records across 18 categories).
 
 Linux Mint testing was performed on an earlier build; runtime acceptance of the latest desktop packages remains pending. Android 17 runtime acceptance and detailed review of the latest MobSF findings remain separate validation items. A GitHub release does not establish Google Play rollout.
-\n## 1.1.13+51 — desktop stable releases (3 December 2026)
+## 1.1.13+51 — desktop stable releases (3 December 2026)
 
 - Published stable Windows, macOS and Linux 1.1.13+51 packages with SHA-256 checksums; Linux checksum manifest has a detached OpenPGP signature.
 - Android 1.1.13+51 remains a private APK test build. The public signed APK is 1.1.11+49.
