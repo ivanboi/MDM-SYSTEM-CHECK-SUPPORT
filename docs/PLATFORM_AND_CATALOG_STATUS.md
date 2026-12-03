@@ -1,33 +1,21 @@
 # Platform and signed catalogue status
 
-## Current release status — 28 November 2026
+## Current release status — 3 December 2026
 
-| Platform | Stable version | Distribution |
+| Platform | Published GitHub version | Distribution |
 | --- | --- | --- |
-| Android | 1.1.9+45 | [APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9); Google Play updated per maintainer confirmation |
-| Windows | 1.1.9+45 | [Portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.9); unsigned, no MSIX |
-| macOS | 1.1.9+45 | [Portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.9); not Developer ID signed or notarized |
-| Linux | 1.1.10+46 | [AppImage, DEB, TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.10); detached OpenPGP checksum signature |
+| Android | 1.1.9+45 | [Signed APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9); Google Play is managed separately |
+| Windows | 1.1.11+49 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11); no Authenticode signature or MSIX |
+| macOS | 1.1.11+49 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.11); not Developer ID signed or notarized |
+| Linux | 1.1.11+49 | [AppImage, DEB, TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.11); detached OpenPGP checksum signature |
 
-Linux 1.1.9 was tested on Linux Mint by the maintainer: launch and network diagnostics worked in AppImage and DEB; window title, icon and export destination needed correction. Linux 1.1.10 includes GTK title/icon changes and native CSV Save As starting in the configured Downloads directory, displaying the saved path. The release is published; retesting these fixes on Linux Mint is pending. AppImage requires no administrator privileges; DEB installation uses sudo, but normal execution does not. Verify the signed checksum manifest using the independently authenticated public key before installation. Android 17 runtime acceptance, detailed MobSF regression comparison and complete Windows/macOS security audits remain unconfirmed.
+The [release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json) and release assets were checked on 3 December. The 1.1.11 interface refresh includes the redesigned Tools screen and license attribution (Proudly made in France, https://www.ivanboi.fr). The subsequent 2 December source change makes Tools the startup screen on every platform; the published desktop binaries predate that change. Android 1.1.11 AAB generation succeeded on 1 December, but Play Console submission/rollout and a new APK incorporating the startup change are not confirmed. Android test APK builds are private; the public APK is not the Google Play update channel.
 
-The [release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json) records the current public assets. Older release notes below are historical snapshots, not current status.
+Catalogue v9 remains independent (522 records, 18 categories). Linux Mint 1.1.9 diagnostics were tested by the maintainer; the 1.1.10 icon and Downloads export fixes are included in later source, but retesting the latest desktop binaries is pending. Detailed MobSF regression review and Android 17 runtime acceptance remain pending. Older dated entries below are historical snapshots.
 
-## Android 1.1.9+45 — validated release candidate
+## Android release channels
 
-Signed APK and AAB builds, signature verification, Flutter tests and analysis, APK backup-policy check, local MobSF scans and OWASP CI passed on 25 November 2026. APK functional validation is maintainer-confirmed. Motorola and Crosscall manufacturer-provided OTA/FOTA descriptions are corrected; signed catalogue v9 is unchanged. Detailed MobSF comparison with 1.1.8 remains pending. Google Play 1.1.8+44 is confirmed; 1.1.9 rollout is pending. Public GitHub APK and desktop releases remain 1.1.6; desktop 1.1.9 builds have not been launched.
-
-_Last reviewed: 25 November 2026._
-
-| Platform | Current version | Distribution |
-| --- | --- | --- |
-| Android | 1.1.8+44 (Play); 1.1.9+45 (validated private build) | Google Play 1.1.8 confirmed; 1.1.9 rollout pending. [Historical public APK 1.1.6](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.6). |
-| Windows | [1.1.6 x64 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.6) | SHA-256; unsigned executable; no MSIX or Microsoft Store. |
-| macOS | [1.1.6 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.6) | SHA-256; not Developer ID signed or notarized. |
-| Linux | [1.1.6 x64](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.6) | AppImage, DEB, TAR.GZ; OpenPGP-signed checksum manifest; runtime acceptance pending. |
-| iOS | Not published | Network profile references only. |
-
-Android 1.1.8 includes cumulative 1.1.7 security fixes and signed APK/AAB release-candidate MobSF scanning. Android 12 minimum; Android 17 runtime acceptance pending. The maintainer confirms Play 1.1.8 production availability on 25 November 2026. Detailed AAB findings review and automated regression gates remain pending.
+The public signed APK is 1.1.9+45. The 1.1.11+49 AAB was built on 1 December; store availability is not confirmed. Test APKs and production AABs are separate private CI outputs.
 
 ## Active signed network catalogue
 
@@ -62,7 +50,7 @@ The standalone ChromeOS and Fairphone entries are network-profile checks/referen
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v9 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; Android, Windows and macOS public 1.1.6 binaries are confirmed; Google Play rollout is separate.
 
 
-## Current catalogue and release status
+## Catalogue v9 publication record
 
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v8 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; Android, Windows and macOS public 1.1.6 binaries are confirmed; Google Play rollout is separate.
 

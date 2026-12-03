@@ -2,11 +2,11 @@
 
 The macOS edition of MDM SystemCheck is distributed through GitHub as a ZIP containing the complete **MDM SystemCheck.app** bundle. It does **not** use the Mac App Store.
 
-**Release status:** **macOS 1.1.5 is published and verified**. GitHub Actions successfully compiled a universal app and verified the stable ZIP and its SHA-256.
+**Release status:** **macOS 1.1.11 is published and verified**. GitHub Actions successfully compiled a universal app and verified the stable ZIP and its SHA-256.
 
 ## Downloads
 
-- [macOS stable v1.1.5](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.5), **published**.
+- [macOS stable v1.1.11](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.11), **published**.
 - Development builds use the `latest-macos-dev` tag when one is published; no public development assets were verified in this audit.
 - Assets: `MDM-SystemCheck-macOS.zip` and `SHA256SUMS-macos.txt`.
 
@@ -46,6 +46,6 @@ The computed hex digest must match the release checksum.
 [Public support](../README.md) · [Security](../SECURITY.md) · [Privacy](../PRIVACY.md)
 
 
-## Current catalogue and release status
+## Catalogue v9 publication record
 
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval and post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v8 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; public 1.1.6 binaries and Google Play rollout are not yet confirmed.

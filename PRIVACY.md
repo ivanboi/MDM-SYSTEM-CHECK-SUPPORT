@@ -1,5 +1,7 @@
 # MDM SystemCheck Privacy Policy
 
+Version 1.1.11 interface and startup-navigation changes do not themselves introduce a new data collection purpose. The current distribution channels are listed in the [release status](docs/PLATFORM_AND_CATALOG_STATUS.md).
+
 Updated November 24, 2026
 
 This policy describes how MDM SystemCheck handles data on Android, Windows, macOS and Linux x64, including local network diagnostics, optional file reputation checks (Android only), report export and support.
@@ -90,7 +92,7 @@ For general privacy questions, use the [public support page](https://github.com/
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; Linux retrieval and post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v9 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; public 1.1.6 binaries are verified and Google Play publication is maintainer-confirmed.
 
 
-## Current catalogue and release status
+## Catalogue v9 publication record
 
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; Linux retrieval and post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v8 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; public 1.1.6 binaries are verified and Google Play publication is maintainer-confirmed.
 

@@ -1,23 +1,23 @@
 # MDM SystemCheck — Official Downloads and Support
 
-## Current release status — 28 November 2026
+## Current release status — 3 December 2026
 
-| Platform | Stable version | Distribution |
+| Platform | Published GitHub version | Distribution |
 | --- | --- | --- |
-| Android | 1.1.9+45 | [APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9); Google Play updated per maintainer confirmation |
-| Windows | 1.1.9+45 | [Portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.9); unsigned, no MSIX |
-| macOS | 1.1.9+45 | [Portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.9); not Developer ID signed or notarized |
-| Linux | 1.1.10+46 | [AppImage, DEB, TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.10); detached OpenPGP checksum signature |
+| Android | 1.1.9+45 | [Signed APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9); Google Play is managed separately |
+| Windows | 1.1.11+49 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11); no Authenticode signature or MSIX |
+| macOS | 1.1.11+49 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.11); not Developer ID signed or notarized |
+| Linux | 1.1.11+49 | [AppImage, DEB, TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.11); detached OpenPGP checksum signature |
 
-Linux 1.1.9 was tested on Linux Mint by the maintainer: launch and network diagnostics worked in AppImage and DEB; window title, icon and export destination needed correction. Linux 1.1.10 includes GTK title/icon changes and native CSV Save As starting in the configured Downloads directory, displaying the saved path. The release is published; retesting these fixes on Linux Mint is pending. AppImage requires no administrator privileges; DEB installation uses sudo, but normal execution does not. Verify the signed checksum manifest using the independently authenticated public key before installation. Android 17 runtime acceptance, detailed MobSF regression comparison and complete Windows/macOS security audits remain unconfirmed.
+The [release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json) and release assets were checked on 3 December. The 1.1.11 interface refresh includes the redesigned Tools screen and license attribution (Proudly made in France, https://www.ivanboi.fr). The subsequent 2 December source change makes Tools the startup screen on every platform; the published desktop binaries predate that change. Android 1.1.11 AAB generation succeeded on 1 December, but Play Console submission/rollout and a new APK incorporating the startup change are not confirmed. Android test APK builds are private; the public APK is not the Google Play update channel.
 
-The [release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json) records the current public assets. Older release notes below are historical snapshots, not current status.
+Catalogue v9 remains independent (522 records, 18 categories). Linux Mint 1.1.9 diagnostics were tested by the maintainer; the 1.1.10 icon and Downloads export fixes are included in later source, but retesting the latest desktop binaries is pending. Detailed MobSF regression review and Android 17 runtime acceptance remain pending. Older dated entries below are historical snapshots.
 
-## Pending next release — OEM profile display
+## Manufacturer profile display
 
-- Correct Motorola and Crosscall profile descriptions across Android, Windows, macOS and Linux to reflect manufacturer-provided OTA/FOTA endpoints in signed catalogue v9; Motorola DNS/TCP 443 and 8443, Crosscall active DNS/TCP reachability only. Select Android separately for shared services. Fairphone remains unchanged. These are not OTA transactions or a complete vendor firewall policy. Updated source is not yet a verified published binary.
+The Motorola and Crosscall profile description corrections are included in Android 1.1.9. Manufacturer-specific servers do not replace the shared Android profile.
 
-## Android security and release status — 1.1.8
+## Historical Android security status — 1.1.8
 
 Android 1.1.8+44 incorporates the cumulative 1.1.7 security fixes. Signed APK and AAB builds completed with local MobSF analysis; the maintainer reviewed the APK report and reports that it matches 1.1.7. Google Play production availability of Android 1.1.8+44 is confirmed by the maintainer on 25 November 2026. Historical public APK and desktop downloads remain 1.1.6. Android 12 is the minimum; Android 17 and Linux runtime acceptance remain pending. Four narrowly scoped captive-portal HTTP exceptions remain intentional. Automated report comparison and severity-based release gates are planned, not yet implemented; Windows/macOS security audits are pending. No active OVH API testing.
 
@@ -28,9 +28,9 @@ Network connectivity and EMM/MDM troubleshooting for Android, Windows, macOS and
 | Platform | Download | Important |
 | --- | --- | --- |
 | Android | [1.1.9 signed APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9) | SHA-256 provided; Google Play publication is managed separately. |
-| Windows | [1.1.9 x64 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.9) | Extract all files. Unsigned executable; **no MSIX / Microsoft Store**. |
-| macOS | [1.1.9 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.9) | Not Apple Developer ID signed or notarized. |
-| Linux | [1.1.10 x64 stable](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.10) | AppImage, DEB and TAR.GZ; OpenPGP-signed checksum manifest; manual validation pending. |
+| Windows | [1.1.11 x64 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11) | Extract all files. Unsigned executable; **no MSIX / Microsoft Store**. |
+| macOS | [1.1.11 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.11) | Not Apple Developer ID signed or notarized. |
+| Linux | [1.1.11 x64 stable](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.11) | AppImage, DEB and TAR.GZ; OpenPGP-signed checksum manifest; manual validation pending. |
 | Development | [All releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases) | Prereleases may be unstable. |
 
 Only a published release with its downloadable assets is an installable version. GitHub source commits and successful CI tests alone do not confirm an app-store rollout. Check the [platform status](docs/PLATFORM_AND_CATALOG_STATUS.md).
@@ -87,7 +87,7 @@ Do not post credentials, private network destinations, serial numbers, IMEIs, to
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v9 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; Android, Windows and macOS public 1.1.6 binaries are confirmed; Google Play rollout is separate.
 
 
-## Current catalogue and release status
+## Catalogue v9 publication record
 
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v8 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; Android, Windows and macOS public 1.1.6 binaries are confirmed; Google Play rollout is separate.
 
@@ -101,7 +101,7 @@ The private main branch contains a manual Release Manager (`.github/workflows/re
 
 Verified public 1.1.6 downloads: [Android APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.6), [Windows ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.6), [macOS ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.6). Signed Android AAB is available in the private CI artifact; Play Store rollout is separate. Linux stable publication succeeded; manual validation remains pending. Existing stable releases and catalogue v9 are unchanged.
 
-## Current release status — 1.1.6+42 (24 November 2026)
+## Historical release status — 1.1.6+42 (24 November 2026)
 
 Android, Windows, macOS and Linux stable 1.1.6 releases are verified on GitHub. Linux x86-64 1.1.6 preview has passed analysis, tests, native build, packaging and publication; its AppImage, DEB, portable tar.gz and SHA-256 file are available. Stable promotion succeeded using the same verified binaries without rebuilding; the stable tag and all four assets are verified. The Linux checksum manifest is OpenPGP-signed; manual desktop compatibility, CSV export and catalogue retrieval remain unverified.
 

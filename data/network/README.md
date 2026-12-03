@@ -21,7 +21,7 @@ Each ID must be unique and match `[a-z0-9-]+`. `host` must be a concrete hostnam
 | `device:android` | Shared Android Enterprise, Google Play, enrollment, FCM, content and Google updates |
 | `device:samsung` | Samsung Knox **device** services: KME, Knox Configure, E-FOTA, licensing, optional Asset Intelligence and Remote Support |
 | `mdm:knox-manage` | **Independent Samsung Knox Manage MDM**, with client and separate server/provider flows |
-| `device:motorola` | Motorola OEM-specific services (currently community-sourced CDS OTA DNS/TCP) |
+| `device:motorola` | Motorola OEM-specific services (manufacturer-provided OTA DNS/TCP and historical community references) |
 | `device:crosscall` | Crosscall OEM-specific FOTA services; two active maintainer-provided endpoints and two historical references |
 | `device:chromeos` | Google-documented ChromeOS enterprise enrollment, device attestation, update metadata and download hosts (15 testable targets) |
 | `device:fairphone` | Fairphone Gen. 6-specific OTA host not verified; two documentation-only records, including a legacy FP2 warning; do not probe as Gen. 6 OTA |
@@ -65,13 +65,13 @@ Do not edit the live signed CSV independently of its manifest.
 4. It publishes the CSV and manifest atomically to support main. Check the public validation workflow. Never commit or expose signing secrets.
 5. On a supported client, refresh the catalogue, verify the reported version, and test offline cache/fallback. Add a new app release only when schema, category support, security public key or probe logic changes.
 
-Existing v1–v5 signatures use the legacy public key; v6 and newer use the rotated one. Current application release **1.1.5** trusts both and recognizes all 18 catalogue categories. Apps 1.1.3–1.1.4 lack v7's new categories and preserve a last-good catalogue. Apps 1.1.2 and earlier cannot use v6+: upgrade them, rather than weakening verification. Local manual CSV imports remain user-approved and **unsigned**; importing a category replaces rather than merges its records.
+Existing v1–v5 signatures use the legacy public key; v6 and newer use the rotated one. Application version **1.1.5 and later** trusts both and recognizes all 18 catalogue categories. Apps 1.1.3–1.1.4 lack v7's new categories and preserve a last-good catalogue. Apps 1.1.2 and earlier cannot use v6+: upgrade them, rather than weakening verification. Local manual CSV imports remain user-approved and **unsigned**; importing a category replaces rather than merges its records.
 
 ## Signed catalogue v8 (historical)
 
 Catalogue v8 (24 November 2026): 507 records in 18 categories, published automatically with the existing Ed25519 key. Android confirmed verified GitHub catalogue v8 with zero manual entries. Windows/macOS runtime refresh and new OEM reachability tests remain pending. Four maintainer-provided Crosscall FOTA records (two active, two historical) and six Motorola additions (five active, one staging reference) are included. Carrier applicability varies. These are connectivity checks, not OTA transactions or independently verified vendor allowlists.
 
 
-## Current catalogue and release status
+## Catalogue v9 publication record
 
 Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval and post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v8 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; public 1.1.6 binaries and Google Play rollout are not yet confirmed.

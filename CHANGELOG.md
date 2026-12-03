@@ -1,27 +1,33 @@
 # Changelog
 
-## Current release status — 28 November 2026
+## Current release status — 3 December 2026
 
-| Platform | Stable version | Distribution |
+| Platform | Published GitHub version | Distribution |
 | --- | --- | --- |
-| Android | 1.1.9+45 | [APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9); Google Play updated per maintainer confirmation |
-| Windows | 1.1.9+45 | [Portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.9); unsigned, no MSIX |
-| macOS | 1.1.9+45 | [Portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.9); not Developer ID signed or notarized |
-| Linux | 1.1.10+46 | [AppImage, DEB, TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.10); detached OpenPGP checksum signature |
+| Android | 1.1.9+45 | [Signed APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9); Google Play is managed separately |
+| Windows | 1.1.11+49 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11); no Authenticode signature or MSIX |
+| macOS | 1.1.11+49 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.11); not Developer ID signed or notarized |
+| Linux | 1.1.11+49 | [AppImage, DEB, TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.11); detached OpenPGP checksum signature |
 
-Linux 1.1.9 was tested on Linux Mint by the maintainer: launch and network diagnostics worked in AppImage and DEB; window title, icon and export destination needed correction. Linux 1.1.10 includes GTK title/icon changes and native CSV Save As starting in the configured Downloads directory, displaying the saved path. The release is published; retesting these fixes on Linux Mint is pending. AppImage requires no administrator privileges; DEB installation uses sudo, but normal execution does not. Verify the signed checksum manifest using the independently authenticated public key before installation. Android 17 runtime acceptance, detailed MobSF regression comparison and complete Windows/macOS security audits remain unconfirmed.
+The [release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json) and release assets were checked on 3 December. The 1.1.11 interface refresh includes the redesigned Tools screen and license attribution (Proudly made in France, https://www.ivanboi.fr). The subsequent 2 December source change makes Tools the startup screen on every platform; the published desktop binaries predate that change. Android 1.1.11 AAB generation succeeded on 1 December, but Play Console submission/rollout and a new APK incorporating the startup change are not confirmed. Android test APK builds are private; the public APK is not the Google Play update channel.
 
-The [release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json) records the current public assets. Older release notes below are historical snapshots, not current status.
+Catalogue v9 remains independent (522 records, 18 categories). Linux Mint 1.1.9 diagnostics were tested by the maintainer; the 1.1.10 icon and Downloads export fixes are included in later source, but retesting the latest desktop binaries is pending. Detailed MobSF regression review and Android 17 runtime acceptance remain pending. Older dated entries below are historical snapshots.
 
-## Current status — 25 November 2026
+## 1.1.11+49 — interface refresh (1 December 2026)
+
+- Redesigned Tools navigation and license attribution, including the project website.
+- Desktop stable releases published for Windows, macOS and Linux. Android production AAB built; public APK remains 1.1.9.
+- 2 December (source only): Tools now opens at startup on all platforms; publication of binaries containing this change is not confirmed.
+
+## Historical status — 25 November 2026
 
 Android 1.1.8+44 incorporates the cumulative 1.1.7 security fixes. Signed APK and AAB builds completed with local MobSF analysis; the maintainer reviewed the APK report and reports that it matches 1.1.7. Google Play production availability of Android 1.1.8+44 is confirmed by the maintainer on 25 November 2026. Historical public APK and desktop downloads remain 1.1.6. Android 12 is the minimum; Android 17 and Linux runtime acceptance remain pending. Four narrowly scoped captive-portal HTTP exceptions remain intentional. Automated report comparison and severity-based release gates are planned, not yet implemented; Windows/macOS security audits are pending. No active OVH API testing.
 
-## Android 1.1.9+45 — validated release candidate
+## Historical Android 1.1.9+45 validation
 
 Android **1.1.9+45** (25 November 2026): signed APK and AAB builds, Flutter analysis and tests, signature verification, Android backup-policy check (APK), local MobSF scans and OWASP CI succeeded. The maintainer confirmed APK functional testing. Motorola and Crosscall manufacturer-provided OTA/FOTA profile descriptions are corrected; catalogue v9 remains unchanged (522 records, 18 categories). Detailed MobSF findings comparison against 1.1.8 remains pending; scan completion does not imply zero vulnerabilities. Google Play production remains 1.1.8+44 (maintainer-confirmed); 1.1.9 rollout is not confirmed. Public GitHub APK and desktop releases remain 1.1.6; desktop 1.1.9 builds have not been launched.
 
-## Unreleased — desktop 1.1.9
+## Historical desktop 1.1.9 planning
 
 - Windows, macOS and Linux builds and platform-specific validation pending. No iOS IPA is distributed.
 
@@ -222,7 +228,7 @@ The private main branch contains a manual Release Manager (`.github/workflows/re
 
 Verified public 1.1.6 downloads: [Android APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.6), [Windows ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.6), [macOS ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.6). Signed Android AAB is available in the private CI artifact; Play Store rollout is separate. Linux stable publication succeeded; manual validation remains pending. Existing stable releases and catalogue v9 are unchanged.
 
-## Current release status — 1.1.6+42 (24 November 2026)
+## Historical release status — 1.1.6+42 (24 November 2026)
 
 Android, Windows, macOS and Linux stable 1.1.6 releases are verified on GitHub. Linux x86-64 1.1.6 preview has passed analysis, tests, native build, packaging and publication; its AppImage, DEB, portable tar.gz and SHA-256 file are available. Stable promotion succeeded using the same verified binaries without rebuilding; the stable tag and all four assets are verified. Linux packages are unsigned and manual desktop compatibility, CSV export and catalogue retrieval remain unverified.
 

@@ -1,5 +1,7 @@
 # Linux release verification
 
+Current Linux release: [1.1.11+49](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.11), with detached checksum signature and public key. Latest desktop runtime acceptance remains pending.
+
 The MDM SystemCheck release signing identity uses an Ed25519 certification primary key and a dedicated Ed25519 signing subkey.
 
 - Identity: MDM SystemCheck Releases
