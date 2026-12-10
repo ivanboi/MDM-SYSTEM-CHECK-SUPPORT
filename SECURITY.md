@@ -1,26 +1,26 @@
 # Security Policy — MDM SystemCheck
 
-## Security status — 3 December 2026
+## Security status — 10 December 2026
 
-Android 1.1.9 APK release includes cumulative 1.1.7/1.1.8 hardening and passed MobSF static analysis. Android 1.1.11 AAB generation succeeded on 1 December; the latest source OWASP workflow passed on 2 December. These checks do not establish absence of vulnerabilities or confirm store rollout. Detailed MobSF findings comparison, Android 17 runtime acceptance and comprehensive desktop security reviews remain pending. Android 12 minimum; narrowly scoped captive-portal HTTP exceptions remain intentional. No active OVH API penetration testing is asserted. See the [current release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json).
+Android 1.1.14+52 is the latest stable signed APK; the signed AAB is available privately for manual Google Play submission. Both release workflows passed Flutter static analysis, unit/widget tests, signature verification, SHA-256 checksum generation and MobSF static analysis. The APK also passed the compiled backup-policy check. Both binaries contain 1,043,764 bytes (1.04 MB) of uncompressed DEX and private R8 mapping artifacts were retained. This is below the 10 MB DEX threshold discussed for Google Play's upcoming optimization requirements; Android vitals memory metrics and Play rollout remain unverified. Scan completion is not proof of absence of vulnerabilities; detailed MobSF findings comparison, Android 17 runtime acceptance and comprehensive desktop security reviews remain pending. Android 12 minimum; narrowly scoped captive-portal HTTP exceptions remain intentional. No active OVH API penetration testing is asserted. See the [current release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json).
 
 ## Supported versions
 
-Security fixes target the [latest stable Android release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.9). Fixes for older versions are not guaranteed.
+Security fixes target the [latest stable Android release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14). Fixes for older versions are not guaranteed.
 
 ## macOS desktop security
 
-The macOS ZIP is **not** Apple Developer ID signed or notarized. Gatekeeper, XProtect and managed-device policies should remain enabled. The build sandbox requests only network-client/server functions for diagnostics and read/write access to files explicitly selected through the native picker. There is no Apple Store publication. See [macOS installation and security guidance](docs/MACOS_DOWNLOAD.md). The public macOS 1.1.11 ZIP and checksum have been verified in GitHub Releases.
+The macOS ZIP is **not** Apple Developer ID signed or notarized. Gatekeeper, XProtect and managed-device policies should remain enabled. The build sandbox requests only network-client/server functions for diagnostics and read/write access to files explicitly selected through the native picker. There is no Apple Store publication. See [macOS installation and security guidance](docs/MACOS_DOWNLOAD.md). The public macOS 1.1.13 ZIP and checksum have been verified in GitHub Releases.
 
 ## Windows portable ZIP distribution security
 
-Windows 1.1.11 is **unsigned**. See [Windows signing and verification](docs/WINDOWS_SIGNING.md) for trusted signing options and current limitations.
+Windows 1.1.13 is **unsigned**. See [Windows signing and verification](docs/WINDOWS_SIGNING.md) for trusted signing options and current limitations.
 
-The official Windows x64 release uses a portable ZIP available from this public repository's [Windows GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11). It is **not code signed** and has not passed Microsoft Store certification. Download only from this repository, validate the accompanying SHA-256 checksum and keep Windows SmartScreen, antivirus and enterprise protections enabled. SHA-256 is an integrity check, not proof of publisher identity. Windows may warn or block unsigned apps; enterprise-managed devices may prohibit running them entirely.
+The official Windows x64 release uses a portable ZIP available from this public repository's [Windows GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.13). It is **not code signed** and has not passed Microsoft Store certification. Download only from this repository, validate the accompanying SHA-256 checksum and keep Windows SmartScreen, antivirus and enterprise protections enabled. SHA-256 is an integrity check, not proof of publisher identity. Windows may warn or block unsigned apps; enterprise-managed devices may prohibit running them entirely.
 
 ## Retired Windows MSIX packages
 
-Microsoft Store/MSIX distribution is **discontinued**, and no new MSIX files are generated or published. Older unsigned MSIX files from historical private releases are **unsupported archives**; they are not trusted installers and should not be sideloaded. Download the Windows portable ZIP only from verified [public GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11). SHA-256 is an integrity check, not publisher authentication. Keep SmartScreen and enterprise protections enabled.
+Microsoft Store/MSIX distribution is **discontinued**, and no new MSIX files are generated or published. Older unsigned MSIX files from historical private releases are **unsupported archives**; they are not trusted installers and should not be sideloaded. Download the Windows portable ZIP only from verified [public GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.13). SHA-256 is an integrity check, not publisher authentication. Keep SmartScreen and enterprise protections enabled.
 
 ## Network reference catalogue and offline local import
 
@@ -47,7 +47,7 @@ Results, preferences, and configured MDM endpoints are stored **locally, without
 ## Protections described in the code
 
 - Android application storage sandboxing; application backups are disabled. Cleartext HTTP is denied by default, except for narrowly scoped connectivity-check domains used to diagnose captive portals (`connectivitycheck.gstatic.com`, `connectivitycheck.android.com`, `captive.apple.com`, and `www.msftconnecttest.com`).
-- Production APKs and AABs use a persistent Android signing key stored securely outside Git; APK signatures are verified in CI. Signing keys and credentials must never be shared through public support channels.
+- Production APKs and AABs use a persistent Android signing key stored securely outside Git; APK and AAB signatures are verified in CI. Signing keys and credentials must never be shared through public support channels.
 - TLS certificate and hostname validation for HTTPS; 1.1.5 distinguishes platform-reported hostname mismatch, expired/not-yet-valid certificates, untrusted chains and generic handshake errors without disabling verification.
 - Neutralization of CSV values that could be interpreted as spreadsheet formulas.
 - Validation of the expected source IP address and port for UDP responses; sending a UDP datagram alone does not prove IPsec connectivity.
