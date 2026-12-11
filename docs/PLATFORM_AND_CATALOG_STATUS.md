@@ -1,17 +1,17 @@
 # Platform and signed catalogue status
 
-## Current release status — 10 December 2026
+## Current release status — 11 December 2026
 
 | Platform | Latest public GitHub release | Distribution |
 | --- | --- | --- |
 | Android | [1.1.14+52](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14) | Signed APK; Google Play AAB is handled separately. |
-| Windows | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.13) | Portable x64 ZIP; no Authenticode signature or MSIX. |
-| macOS | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.13) | Portable app ZIP; not Developer ID signed or notarized. |
-| Linux | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.13) | AppImage, DEB and TAR.GZ; detached OpenPGP signature for the checksum manifest. |
+| Windows | [1.1.16+54](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16) | Portable x64 ZIP; no Authenticode signature or MSIX. |
+| macOS | [1.1.16+54](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.16) | Portable app ZIP; not Developer ID signed or notarized. |
+| Linux | [1.1.16+54](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.16) | AppImage, DEB and TAR.GZ; detached OpenPGP signature for the checksum manifest. |
 
 The public release manifest (`releases.json`) lists stable assets. Latest public Android APK is 1.1.14+52. Signed production AAB 1.1.16+54 was built by Release Manager #15 and is ready for manual Play upload; Play rollout is pending. Both CI builds passed Flutter analysis, unit/widget tests, signature verification and MobSF analysis; each reported 1.04 MB uncompressed DEX and retained R8 mapping. Play rollout and Android vitals memory metrics remain unverified.
 
-Desktop 1.1.13+51 stable releases are published for Windows, macOS and Linux. They include the updated shared interface and diagnostic navigation; VirusTotal opens through the system browser on desktop. Play Integrity remains Android-only. The signed network catalogue remains independent at v9 (522 records across 18 categories).
+Desktop 1.1.16+54 stable releases are published for Windows, macOS and Linux. They include the updated shared interface and diagnostic navigation; VirusTotal opens through the system browser on desktop. Play Integrity remains Android-only. The active signed network catalogue is independent of the app releases: v11 (520 flows across 17 categories).
 
 Linux Mint testing was performed on an earlier build; runtime acceptance of the latest desktop packages remains pending. Android 17 runtime acceptance and detailed review of the latest MobSF findings remain separate validation items. A GitHub release does not establish Google Play rollout.
 ## Active signed network catalogue
