@@ -1,3 +1,9 @@
+## 1.1.17+55 — Google Play AAB rebuild (11 December 2026)
+
+- Google Play had already consumed versionCode 54, so the production bundle was incremented to 1.1.17+55 (versionCode 55).
+- Release Manager #16 built the signed production AAB; signature verification and MobSF analysis passed. Manual Play Console upload and rollout are pending.
+- The public Android APK remains 1.1.14+52; no new public APK was released by this AAB-only run.
+
 ## 1.1.16+54 — Fairphone profile removal (11 December 2026)
 
 - Remove the dedicated Fairphone profile; select Android common services.
