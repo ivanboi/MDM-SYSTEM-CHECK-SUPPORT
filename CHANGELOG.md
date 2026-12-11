@@ -1,7 +1,7 @@
 ## 1.1.17+55 — Google Play AAB rebuild (11 December 2026)
 
 - Google Play had already consumed versionCode 54, so the production bundle was incremented to 1.1.17+55 (versionCode 55).
-- Release Manager #16 built the signed production AAB; signature verification and MobSF analysis passed. Manual Play Console upload and rollout are pending.
+- Release Manager #16 built the signed production AAB; signature verification and MobSF analysis passed. The maintainer reports the AAB uploaded to Play Console; processing, acceptance and rollout remain unconfirmed.
 - The public Android APK remains 1.1.14+52; no new public APK was released by this AAB-only run.
 
 ## 1.1.16+54 — Fairphone profile removal (11 December 2026)
@@ -9,7 +9,7 @@
 - Remove the dedicated Fairphone profile; select Android common services.
 - Signed catalogue v11 published with 520 rows across 17 categories.
 - Release Manager #15 built Android APK/AAB, Windows and macOS. Public desktop releases are available for [Windows](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16), [macOS](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.16) and [Linux](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.16). The [public Android APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14) remains 1.1.14+52.
-- Google Play publication of the AAB remains pending.
+- The 1.1.16+54 AAB was rejected because versionCode 54 was already used. The replacement 1.1.17+55 was built and the maintainer reports it uploaded to Play Console; review and rollout remain unconfirmed.
 
 # Changelog
 
