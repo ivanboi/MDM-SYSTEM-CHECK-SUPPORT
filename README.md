@@ -9,7 +9,7 @@
 | macOS | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.13) | Portable app ZIP; not Developer ID signed or notarized. |
 | Linux | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.13) | AppImage, DEB and TAR.GZ; detached OpenPGP signature for the checksum manifest. |
 
-The public release manifest (`releases.json`) lists the stable assets. Android 1.1.14+52 signed APK is published and the signed AAB is available privately for manual Google Play Console upload. Both CI builds passed Flutter analysis, unit/widget tests, signature verification and MobSF analysis; each reported 1.04 MB uncompressed DEX and retained R8 mapping. Play rollout and Android vitals memory metrics remain unverified.
+The public release manifest (`releases.json`) lists the stable assets. Public Android APK is 1.1.14+52. Signed production AAB 1.1.16+54 is ready for manual Google Play Console upload; Play publication is pending. Both CI builds passed Flutter analysis, unit/widget tests, signature verification and MobSF analysis; each reported 1.04 MB uncompressed DEX and retained R8 mapping. Play rollout and Android vitals memory metrics remain unverified.
 
 Desktop 1.1.13+51 stable releases are published for Windows, macOS and Linux. They include the updated shared interface and diagnostic navigation; VirusTotal opens through the system browser on desktop. Play Integrity remains Android-only. The signed network catalogue remains independent at v9 (522 records across 18 categories).
 
@@ -43,7 +43,7 @@ Only a published release with its downloadable assets is an installable version.
 - **Motorola (specific servers)**: manufacturer-provided Motorola OTA DNS/TCP 443 and 8443 checks (`device:motorola`); select Android separately for common Google requirements.
 - **Crosscall (specific servers)**: two active maintainer-provided FOTA endpoints and two historical references (`device:crosscall`). Select Android separately for shared services.
 - **ChromeOS (specific servers)**: Google-documented enterprise management, attestation, Omaha update and download hosts (`device:chromeos`), tested as remote network paths from the active device.
-- **Fairphone**: manufacturer confirmed no dedicated servers; use the Android profile. Dedicated profile removed from the next application build.
+- **Fairphone**: manufacturer confirmed no dedicated servers; use the Android profile. Dedicated profile removed in application 1.1.16.
 - **Other profiles**: Apple iOS/iPadOS, macOS, Android AOSP Teams Rooms and Windows.
 
 **Samsung Knox Manage** is an independent MDM product (`mdm:knox-manage`), **not** part of the standard Samsung device services. Other supported MDM profiles: Microsoft Intune, Omnissa Workspace ONE, Ivanti, Cisco Meraki Systems Manager, Citrix Endpoint Management and BlackBerry UEM.
