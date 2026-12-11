@@ -1,10 +1,10 @@
 # Windows application signing status and verification
 
-_Last reviewed: 23 November 2026._
+_Last reviewed: 11 December 2026._
 
 ## Current download
 
-The official [Windows 1.1.11 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.11) is **not Authenticode-signed**. The published `SHA256SUMS-windows.txt` lets you check that your downloaded archive matches the release, but SHA-256 alone does not prove who published or built the application.
+The official [Windows 1.1.11 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16) is **not Authenticode-signed**. The published `SHA256SUMS-windows.txt` lets you check that your downloaded archive matches the release, but SHA-256 alone does not prove who published or built the application.
 
 Windows SmartScreen, antivirus, and corporate policies may block unsigned executables. Do **not** disable your security protections to run MDM SystemCheck. If you are using a managed device, ask your IT administrator before proceeding.
 
@@ -37,8 +37,3 @@ If the Digital Signatures tab is absent or verification fails, treat the binary 
 - [Microsoft SmartScreen reputation](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
 - [Download and install Windows](WINDOWS_DOWNLOAD.md)
 - [Security policy](../SECURITY.md)
-
-
-## Catalogue v9 publication record
-
-Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval and post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v8 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; public 1.1.6 binaries and Google Play rollout are not yet confirmed.
