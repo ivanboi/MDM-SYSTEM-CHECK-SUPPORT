@@ -1,6 +1,6 @@
 # Network flow catalogue — single source of truth
 
-**Production (Ed25519 signed v11):** [network-flows.csv](network-flows.csv) and [network-flows.manifest.json](network-flows.manifest.json), with **520 rows in 17 categories**, published atomically; v11 client retrieval not yet confirmed. Fairphone confirmed no dedicated servers; select Android.
+**Production (Ed25519 signed v11):** [network-flows.csv](network-flows.csv) and [network-flows.manifest.json](network-flows.manifest.json), with **520 rows in 17 categories**, published atomically; v11 is compatible with release 1.1.16. Fairphone confirmed no dedicated servers; application 1.1.16 removes that profile; select Android.
 
 The previous signed v5 files (434 rows) and transitional Samsung/unified/v6 snapshot CSVs are preserved in Git history, **not** as parallel editable files. From this point forward, maintain only the canonical CSV + manifest pair.
 

@@ -1,3 +1,10 @@
+## 1.1.16+54 — Fairphone profile removal (11 December 2026)
+
+- Remove the dedicated Fairphone profile; select Android common services.
+- Signed catalogue v11 published with 520 rows across 17 categories.
+- Release Manager #15 built Android APK/AAB, Windows and macOS; Linux release 1.1.16 is published.
+- Google Play publication of the AAB remains pending.
+
 # Changelog
 
 ## 1.1.14+52 — Android quality release (10 December 2026)
