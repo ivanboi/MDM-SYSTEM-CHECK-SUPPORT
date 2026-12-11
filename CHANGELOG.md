@@ -2,7 +2,7 @@
 
 - Remove the dedicated Fairphone profile; select Android common services.
 - Signed catalogue v11 published with 520 rows across 17 categories.
-- Release Manager #15 built Android APK/AAB, Windows and macOS; Linux release 1.1.16 is published.
+- Release Manager #15 built Android APK/AAB, Windows and macOS. Public desktop releases are available for [Windows](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16), [macOS](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.16) and [Linux](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.16). The [public Android APK](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14) remains 1.1.14+52.
 - Google Play publication of the AAB remains pending.
 
 # Changelog
@@ -13,14 +13,14 @@
 - Both builds passed tests, signature verification and MobSF analysis; DEX size is 1.04 MB uncompressed and R8 mapping is retained.
 - Google Play rollout and real-device memory metrics remain separate validation items. Desktop releases and catalogue v9 are unchanged.
 
-## Current release status — 10 December 2026
+## Historical release status — 10 December 2026
 
-| Platform | Latest public GitHub release | Distribution |
+| Platform | Public GitHub release at that date | Distribution |
 | --- | --- | --- |
 | Android | [1.1.14+52](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14) | Signed APK; Google Play AAB is handled separately. |
-| Windows | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.13) | Portable x64 ZIP; no Authenticode signature or MSIX. |
-| macOS | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.13) | Portable app ZIP; not Developer ID signed or notarized. |
-| Linux | [1.1.13+51](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.13) | AppImage, DEB and TAR.GZ; detached OpenPGP signature for the checksum manifest. |
+| Windows | 1.1.13+51 (archived) | Portable x64 ZIP; no Authenticode signature or MSIX. |
+| macOS | 1.1.13+51 (archived) | Portable app ZIP; not Developer ID signed or notarized. |
+| Linux | 1.1.13+51 (archived) | AppImage, DEB and TAR.GZ; detached OpenPGP signature for the checksum manifest. |
 
 The public release manifest (`releases.json`) lists the stable assets. Android 1.1.14+52 signed APK is published and the signed AAB is available privately for manual Google Play Console upload. Both CI builds passed Flutter analysis, unit/widget tests, signature verification and MobSF analysis; each reported 1.04 MB uncompressed DEX and retained R8 mapping. Play rollout and Android vitals memory metrics remain unverified.
 
