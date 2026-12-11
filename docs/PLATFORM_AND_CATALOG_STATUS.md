@@ -9,7 +9,7 @@
 | macOS | [1.1.16+54](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.16) | Portable app ZIP; not Developer ID signed or notarized. |
 | Linux | [1.1.16+54](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.16) | AppImage, DEB and TAR.GZ; detached OpenPGP signature for the checksum manifest. |
 
-The public release manifest (`releases.json`) lists stable assets. Latest public Android APK is 1.1.14+52. Signed production AAB 1.1.16+54 was built by Release Manager #15 and is ready for manual Play upload; Play rollout is pending. Both CI builds passed Flutter analysis, unit/widget tests, signature verification and MobSF analysis; each reported 1.04 MB uncompressed DEX and retained R8 mapping. Play rollout and Android vitals memory metrics remain unverified.
+The public release manifest (`releases.json`) lists stable assets. Latest public Android APK is 1.1.14+52. Fresh signed production AAB 1.1.17+55 (versionCode 55) was built by [Release Manager #16](https://github.com/ivanboi/MDM-SYSTEM-CHECK/actions/runs/48785054860) after Google Play reported code 54 already used. Signature verification and MobSF analysis passed; uncompressed DEX is 1.04 MB and the R8 mapping is retained. Manual Play Console upload and rollout remain pending.
 
 Desktop 1.1.16+54 stable releases are published for Windows, macOS and Linux. They include the updated shared interface and diagnostic navigation; VirusTotal opens through the system browser on desktop. Play Integrity remains Android-only. The active signed network catalogue is independent of the app releases: v11 (520 flows across 17 categories).
 
