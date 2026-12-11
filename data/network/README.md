@@ -1,6 +1,6 @@
 # Network flow catalogue — single source of truth
 
-**Production (Ed25519 signed v9):** [network-flows.csv](network-flows.csv) and [network-flows.manifest.json](network-flows.manifest.json), with **522 rows in 18 categories**, published atomically and retrieval confirmed on Android and Windows. Android app 1.1.5+41 is required to recognize the new ChromeOS and Fairphone categories.
+**Production (Ed25519 signed v11):** [network-flows.csv](network-flows.csv) and [network-flows.manifest.json](network-flows.manifest.json), with **520 rows in 17 categories**, published atomically; v11 client retrieval not yet confirmed. Fairphone confirmed no dedicated servers; select Android.
 
 The previous signed v5 files (434 rows) and transitional Samsung/unified/v6 snapshot CSVs are preserved in Git history, **not** as parallel editable files. From this point forward, maintain only the canonical CSV + manifest pair.
 
@@ -24,7 +24,6 @@ Each ID must be unique and match `[a-z0-9-]+`. `host` must be a concrete hostnam
 | `device:motorola` | Motorola OEM-specific services (manufacturer-provided OTA DNS/TCP and historical community references) |
 | `device:crosscall` | Crosscall OEM-specific FOTA services; two active maintainer-provided endpoints and two historical references |
 | `device:chromeos` | Google-documented ChromeOS enterprise enrollment, device attestation, update metadata and download hosts (15 testable targets) |
-| `device:fairphone` | Fairphone Gen. 6-specific OTA host not verified; two documentation-only records, including a legacy FP2 warning; do not probe as Gen. 6 OTA |
 | Other `device:*` | Apple, macOS, Windows, Android AOSP Teams Rooms, optional VoWiFi/ePDG |
 | Other `mdm:*` | Intune, Omnissa Workspace ONE, Ivanti, Meraki, Citrix and BlackBerry |
 
