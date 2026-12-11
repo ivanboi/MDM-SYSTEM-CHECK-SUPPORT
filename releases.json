@@ -43,22 +43,22 @@
       ]
     },
     "macos": {
-      "version": "1.1.13",
-      "build": 51,
-      "tag": "macos-v1.1.13",
-      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.13",
+      "version": "1.1.16",
+      "build": 54,
+      "tag": "macos-v1.1.16",
+      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.16",
       "assets": [
         {
           "name": "MDM-SystemCheck-macOS.zip",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/macos-v1.1.13/MDM-SystemCheck-macOS.zip",
-          "size": 22211366,
-          "digest": "sha256:128f3cc220223a94065e940439d1e892f12d8404ac6c6eba7c6d1aebf30193cb"
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/macos-v1.1.16/MDM-SystemCheck-macOS.zip",
+          "size": 22198699,
+          "digest": "sha256:a3265394cfbdb8a73b593bd804386998c0ed282bd7aafcc2cd307e10d2f32c2e"
         },
         {
           "name": "SHA256SUMS-macos.txt",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/macos-v1.1.13/SHA256SUMS-macos.txt",
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/macos-v1.1.16/SHA256SUMS-macos.txt",
           "size": 92,
-          "digest": "sha256:846970955a470129252d37d8f6776a2160c9b4db03ed6b702aabbe7fdcb1a650"
+          "digest": "sha256:ead2254194538fa2c92ae444c77a632b2fc3f34544c8bb50bbbc1143b70fe8a9"
         }
       ]
     },
