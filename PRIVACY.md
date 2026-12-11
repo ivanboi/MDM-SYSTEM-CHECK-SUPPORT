@@ -8,7 +8,9 @@ This policy describes how MDM SystemCheck handles data on Android, Windows, macO
 
 ## Platform distribution status
 
-The latest public Android GitHub APK is [1.1.11+49](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.11). Android 1.1.13+51 is a private test APK; its signed production AAB was generated for manual Google Play Console submission, but Play rollout is not confirmed. Windows 1.1.13+51 is distributed as a portable ZIP, macOS 1.1.13+51 as a portable ZIP, and Linux 1.1.13+51 as AppImage, DEB and TAR.GZ. Windows is not Authenticode-signed; macOS is not Developer ID signed or notarized. MSIX and Microsoft Store distribution have been abandoned. GitHub receives ordinary download-request metadata; the application does not automatically transmit diagnostic results to GitHub or OVH.
+Current public downloads are Android APK 1.1.14+52, Windows ZIP 1.1.16+54, macOS ZIP 1.1.16+54 and Linux packages 1.1.16+54. The latest Android production AAB is 1.1.17+55; it was uploaded to Play Console per maintainer, while processing and rollout remain unconfirmed. See the [current release status](docs/PLATFORM_AND_CATALOG_STATUS.md).
+
+Windows is unsigned and distributed without MSIX or Microsoft Store. macOS is not Developer ID signed or notarized. GitHub receives ordinary download-request metadata; the application does not automatically transmit diagnostic results to GitHub or the OVH verifier.
 
 ## Public network catalogue and offline import
 
@@ -86,15 +88,6 @@ You can delete individual runs or clear the history in the app. To remove stored
 ## Contact
 
 For general privacy questions, use the [public support page](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/issues) without posting personal or confidential information. For a private security report, follow the [security policy](SECURITY.md).
-
-## Catalogue v9 operational status
-
-Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; Linux retrieval and post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v9 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; public 1.1.6 binaries are verified and Google Play publication is maintainer-confirmed.
-
-
-## Catalogue v9 publication record
-
-Catalogue v9 (24 November 2026): 522 records in 18 categories, automatically signed and published using the existing Ed25519 key. Retrieval confirmed by the maintainer on Android APK and Windows Win32. Native macOS retrieval is maintainer-confirmed; Linux retrieval and post-update APNs/enrollment connectivity tests remain pending. Six legacy APNs gateway records are documentation-only and 15 records were added, including fallback, provider-only references and macOS enrollment paths. The v8 Motorola and Crosscall additions remain available. Network reachability does not prove enrollment, OTA availability or push delivery. Source version 1.1.6+42 includes cache bypass, one checksum-mismatch retry and detailed sync errors; public 1.1.6 binaries are verified and Google Play publication is maintainer-confirmed.
 
 ## Desktop and release metadata clarification
 
