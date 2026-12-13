@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -13,6 +14,10 @@ RULES = {
     "macos": (r"macos-v(\d+\.\d+\.\d+)", {"MDM-SystemCheck-macOS.zip", "SHA256SUMS-macos.txt"}),
     "linux": (r"linux-v(\d+\.\d+\.\d+)", {"MDM-SystemCheck-Linux-x64.AppImage", "MDM-SystemCheck-Linux-x64.deb", "MDM-SystemCheck-Linux-x64.tar.gz", "SHA256SUMS-linux.txt", "SHA256SUMS-linux.txt.asc", "MDM-SystemCheck-public.asc"}),
 }
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise urllib.error.HTTPError(req.full_url, code, msg, headers, fp)
 
 def version(value):
     return tuple(map(int, value.split(".")))
@@ -56,15 +61,18 @@ def refresh(current, releases):
             build = re.search(r"\b" + re.escape(v) + r"\+(\d+)\b", release.get("body") or "")
         if not build:
             raise ValueError(f"Missing explicit build number: {release['tag_name']}")
-        current["platforms"][platform] = dict(version=v, build=int(build[1]), tag=release["tag_name"], url=release["html_url"], assets=selected)
+        tag = release["tag_name"]
+        release_url = f"https://github.com/{REPO}/releases/tag/{tag}"
+        current["platforms"][platform] = dict(version=v, build=int(build[1]), tag=tag, url=release_url, assets=selected)
     return current
 
 def main():
     releases = []
+    opener = urllib.request.build_opener(NoRedirect())
     for page in range(1, 101):
         url = f"https://api.github.com/repos/{REPO}/releases?per_page=100&page={page}"
         req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json", "User-Agent": "mdm-release-manifest"})
-        with urllib.request.urlopen(req, timeout=30) as response:
+        with opener.open(req, timeout=30) as response:
             batch = json.load(response)
         releases.extend(batch)
         if len(batch) < 100:
