@@ -3,22 +3,22 @@
   "channel": "stable",
   "platforms": {
     "android": {
-      "version": "1.1.14",
-      "build": 52,
-      "tag": "v1.1.14",
-      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14",
+      "version": "1.1.18",
+      "build": 56,
+      "tag": "v1.1.18",
+      "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.18",
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/v1.1.14/SHA256SUMS.txt",
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/v1.1.18/SHA256SUMS.txt",
           "size": 82,
-          "digest": "sha256:074a7b1a2f04ae76d0397ea0c4872fb1a5476c40423b1cb69f85626b3dd7979a"
+          "digest": "sha256:ea3ad6d48e5401a9e6748576991abb8a685dee7c234b2f4da9bf12db455db48a"
         },
         {
           "name": "app-release.apk",
-          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/v1.1.14/app-release.apk",
-          "size": 56294409,
-          "digest": "sha256:6d2466f9a7e26f89f42638778a893e5598e421cf85d9777edd770c106a75380b"
+          "url": "https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/download/v1.1.18/app-release.apk",
+          "size": 56294601,
+          "digest": "sha256:cf205ad01141dcd817a2c236a38b9407a189eb9afdb50a6eef2d19e0e787b64f"
         }
       ]
     },
