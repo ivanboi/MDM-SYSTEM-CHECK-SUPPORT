@@ -11,7 +11,7 @@ _Last reviewed: 14 December 2026._
 | macOS | [1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.18) | ZIP; not notarized or Developer ID signed |
 | Linux | [1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.18) | AppImage, DEB, TAR.GZ; signed checksum manifest |
 
-Release Manager #17 built the signed 1.1.18+56 Android bundle and completed the MobSF scan. Google Play rollout is unconfirmed.
+Release Manager #17 built the signed 1.1.18+56 Android bundle and completed the MobSF scan. On 14 December 2026, Google Play Console showed version 1.1.18 (code 56) under review for closed testing. Public production was inactive.
 
 Desktop 1.1.18 releases are published. Linux Mint testing was performed on an earlier build; acceptance of the latest desktop packages remains pending. Android 17 runtime acceptance and detailed review of the latest MobSF findings remain pending.
 
