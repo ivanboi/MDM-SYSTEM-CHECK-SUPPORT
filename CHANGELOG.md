@@ -1,3 +1,9 @@
+## 1.1.18+56 — Updates from About (14 December 2026)
+
+- Windows, macOS and Linux offer on-demand update checks and package downloads. Installation remains manual.
+- Android opens Google Play with a browser fallback. Google Play controls update availability.
+- About and licenses retain the website link without the flag or slogan.
+
 ## 1.1.17+55 — Google Play AAB rebuild (11 December 2026)
 
 - Google Play had already consumed versionCode 54, so the production bundle was incremented to 1.1.17+55 (versionCode 55).
