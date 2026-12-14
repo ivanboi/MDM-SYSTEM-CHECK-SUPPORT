@@ -2,16 +2,18 @@
 
 MDM SystemCheck checks network connectivity from the device running the app. It supports Android, Windows, macOS and Linux. Results do not prove MDM enrollment, server authentication, push delivery, firmware availability or remote device compliance.
 
-## Current stable downloads — 11 December 2026
+## Current stable downloads — 14 December 2026
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Android | 1.1.14+52 | [Signed APK release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14) |
-| Windows | 1.1.16+54 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16) |
-| macOS | 1.1.16+54 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.16) |
-| Linux | 1.1.16+54 | [AppImage, DEB and TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.16) |
+| Android | 1.1.18+56 | [Signed APK release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.18) |
+| Windows | 1.1.18+56 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18) |
+| macOS | 1.1.18+56 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.18) |
+| Linux | 1.1.18+56 | [AppImage, DEB and TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.18) |
 
-Use the [release manifest](releases.json) for the current asset URLs and checksums. The production Android AAB is a separate Google Play upload; the maintainer reports that 1.1.17+55 (versionCode 55) was uploaded to Play Console. Processing, acceptance and rollout are unconfirmed. A GitHub APK release does not indicate Play Store status.
+Use the [release manifest](releases.json) for the current asset URLs and checksums. Google Play availability depends on your account and release track. A GitHub release does not confirm a Play rollout.
+
+In **About**, Android users can open Google Play. On Windows, macOS and Linux, select **Check for updates** to find a newer stable package. Verify the download, close the app and install it manually.
 
 ## Installation guides
 

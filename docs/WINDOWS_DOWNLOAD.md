@@ -4,7 +4,7 @@ MDM SystemCheck for Windows is distributed as an x64 portable ZIP. MSIX and Micr
 
 ## Download
 
-- [Current stable Windows release — 1.1.16+54](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16)
+- [Current stable Windows release — 1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18)
 - Assets: `MDM-SystemCheck-Windows-x64.zip` and `SHA256SUMS-windows.txt`
 
 ## Install and run
