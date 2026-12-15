@@ -36,7 +36,7 @@ OVH is reserved for the optional Android Play Integrity verifier. Diagnostic his
 
 **Never disclose a vulnerability, exploit, secret, or confidential configuration in a public issue.**
 
-Use **Security → Report a vulnerability** in this repository **if private vulnerability reporting is enabled**. Otherwise, contact the maintainer through an established private channel. If no confidential channel is available, do not publish technical details in public issues.
+Private vulnerability reporting was not enabled at the 15 December 2026 review. If it is enabled in the future, use **Security → Report a vulnerability**. Until then, contact the maintainer through an established private channel. If no confidential channel is available, do not publish technical details in public issues.
 
 Include the application and Android versions, reproduction scenario, impact, and prerequisites, with secrets and personal data redacted. No guaranteed response or remediation timeline is offered.
 
@@ -85,4 +85,4 @@ This assessment is not a penetration-test certification or proof of absence of v
 
 ## Release and catalogue integrity
 
-The [public catalogue validation](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49099068990) and [release manifest refresh](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49413521457) succeeded. The manifest lists distribution metadata; the APK signature and Linux signed checksum manifest provide stronger publisher-integrity evidence than an unsigned checksum alone. Download only from the official release links and report suspicious assets privately. Never place production source, unpublished findings, tokens, private keys or personal information in public support issues or assets.
+The [public catalogue validation](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49099068990) and [release manifest refresh](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49413521457) succeeded. The manifest lists distribution metadata; the APK signature and Linux signed checksum manifest provide stronger publisher-integrity evidence than an unsigned checksum alone. GitHub secret scanning and push protection were enabled and the secret-scanning dashboard showed zero open alerts on 15 December 2026. This is limited to detected and supported secret patterns, not proof of absence. Download only from the official release links and report suspicious assets privately. Never place production source, unpublished findings, tokens, private keys or personal information in public support issues or assets.
