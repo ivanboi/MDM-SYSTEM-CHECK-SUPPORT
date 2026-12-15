@@ -1,6 +1,6 @@
 # Platform and signed catalogue status
 
-_Last reviewed: 14 December 2026._
+_Last reviewed: 15 December 2026._
 
 ## Current stable releases
 
@@ -26,3 +26,5 @@ Flow checks run on the device running SystemCheck. Wildcards, server-to-server d
 Connectivity does not prove service authentication, MDM enrollment, push delivery, firmware availability or compliance of another device. No manufacturer update payload or device identifier is sent by the Motorola connectivity probe. Diagnostic history is local unless the user exports or shares it. VirusTotal upload requires an explicit user action.
 
 Windows MSIX and Microsoft Store distribution are discontinued. macOS packages are not Developer ID signed or notarized. Use only the package and checksum assets attached to the current release.
+
+See the [security policy](../SECURITY.md) for confidential reporting, release authenticity and assessment limitations. The latest public catalogue validation on 13 December and manifest refresh on 14 December completed successfully; neither establishes vulnerability-free binaries.
