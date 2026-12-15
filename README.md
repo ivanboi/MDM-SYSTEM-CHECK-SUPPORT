@@ -2,7 +2,7 @@
 
 MDM SystemCheck checks network connectivity from the device running the app. It supports Android, Windows, macOS and Linux. Results do not prove MDM enrollment, server authentication, push delivery, firmware availability or remote device compliance.
 
-## Current stable downloads — 14 December 2026
+## Current stable downloads — 15 December 2026
 
 | Platform | Version | Download |
 | --- | --- | --- |
@@ -34,6 +34,6 @@ Profiles test device-originated paths. Select common Android checks separately w
 
 ## Privacy and support
 
-Diagnostic history remains on the device unless the user exports or shares it. VirusTotal receives a file only after explicit user selection and confirmation in the app. Do not submit passwords, authentication tokens, serial numbers, IMEI, personal data or confidential network details in public issues. Report vulnerabilities according to [SECURITY.md](SECURITY.md).
+Diagnostic history remains on the device unless the user exports or shares it. VirusTotal receives a file only after explicit user selection and confirmation in the app. Do not submit passwords, authentication tokens, serial numbers, IMEI, personal data or confidential network details in public issues. Report vulnerabilities privately according to [SECURITY.md](SECURITY.md). The catalogue validation and release-manifest checks have passed recently; they are not a full security audit.
 
 Historical changes are recorded in [CHANGELOG.md](CHANGELOG.md). The current status and remaining validation items are maintained in [PLATFORM_AND_CATALOG_STATUS.md](docs/PLATFORM_AND_CATALOG_STATUS.md).

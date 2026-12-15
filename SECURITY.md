@@ -1,30 +1,32 @@
 # Security Policy — MDM SystemCheck
 
-## Security status — 11 December 2026
+## Security status — 15 December 2026
 
-Android 1.1.14+52 is the latest stable signed APK. Production AAB 1.1.17+55 (versionCode 55) passed signature verification and MobSF analysis; the maintainer reports upload to Play Console, with processing and rollout unconfirmed. Both release workflows passed Flutter static analysis, unit/widget tests, signature verification, SHA-256 checksum generation and MobSF static analysis. The APK also passed the compiled backup-policy check. Both binaries contain 1,043,764 bytes (1.04 MB) of uncompressed DEX and private R8 mapping artifacts were retained. This is below the 10 MB DEX threshold discussed for Google Play's upcoming optimization requirements; Android vitals memory metrics and Play rollout remain unverified. Scan completion is not proof of absence of vulnerabilities; detailed MobSF findings comparison, Android 17 runtime acceptance and comprehensive desktop security reviews remain pending. Android 12 minimum; narrowly scoped captive-portal HTTP exceptions remain intentional. No active OVH API penetration testing is asserted. See the [current release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json).
+All four public GitHub platforms are at **1.1.18+56**, as listed in the [public release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json). Android APK is signed; Windows portable ZIP is unsigned; macOS ZIP is not Developer ID signed or notarized; Linux has a detached OpenPGP signature for its checksum manifest. Google Play 1.1.18 (code 56) was under closed-testing review on 14 December according to the recorded project status; public production rollout was not confirmed. Android 12 remains the minimum. The active independent signed catalogue is v11 (520 flows across 17 categories).
+
+The maintainer's release records show Android signature verification, analysis, tests and MobSF scan execution passed for the signed APK and AAB. Recent automated source and dependency checks and public catalogue validation completed successfully. These checks do not establish that the released software is vulnerability-free; latest MobSF finding triage, Android 17 and desktop runtime acceptance, and active OVH verifier assessment remain pending. See [current platform and catalogue status](docs/PLATFORM_AND_CATALOG_STATUS.md).
 
 ## Supported versions
 
-Security fixes target the [latest stable Android release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.14). Fixes for older versions are not guaranteed.
+Security fixes target the [latest stable Android release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.18). Security fixes are intended for current supported releases across all published platforms; fixes for older versions are not guaranteed.
 
 ## macOS desktop security
 
-The macOS ZIP is **not** Apple Developer ID signed or notarized. Gatekeeper, XProtect and managed-device policies should remain enabled. The build sandbox requests only network-client/server functions for diagnostics and read/write access to files explicitly selected through the native picker. There is no Apple Store publication. See [macOS installation and security guidance](docs/MACOS_DOWNLOAD.md). The public macOS 1.1.16 ZIP and checksum are listed in GitHub Releases.
+The macOS ZIP is **not** Apple Developer ID signed or notarized. Gatekeeper, XProtect and managed-device policies should remain enabled. The build sandbox requests only network-client/server functions for diagnostics and read/write access to files explicitly selected through the native picker. There is no Apple Store publication. See [macOS installation and security guidance](docs/MACOS_DOWNLOAD.md). The public macOS 1.1.18 ZIP and checksum are listed in GitHub Releases.
 
 ## Windows portable ZIP distribution security
 
-Windows 1.1.16 is **unsigned**. See [Windows signing and verification](docs/WINDOWS_SIGNING.md) for trusted signing options and current limitations.
+Windows 1.1.18 is **unsigned**. See [Windows signing and verification](docs/WINDOWS_SIGNING.md) for trusted signing options and current limitations.
 
-The official Windows x64 release uses a portable ZIP available from this public repository's [Windows GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16). It is **not code signed** and has not passed Microsoft Store certification. Download only from this repository, validate the accompanying SHA-256 checksum and keep Windows SmartScreen, antivirus and enterprise protections enabled. SHA-256 is an integrity check, not proof of publisher identity. Windows may warn or block unsigned apps; enterprise-managed devices may prohibit running them entirely.
+The official Windows x64 release uses a portable ZIP available from this public repository's [Windows GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18). It is **not code signed** and has not passed Microsoft Store certification. Download only from this repository, validate the accompanying SHA-256 checksum and keep Windows SmartScreen, antivirus and enterprise protections enabled. SHA-256 is an integrity check, not proof of publisher identity. Windows may warn or block unsigned apps; enterprise-managed devices may prohibit running them entirely.
 
 ## Retired Windows MSIX packages
 
-Microsoft Store/MSIX distribution is **discontinued**, and no new MSIX files are generated or published. Older unsigned MSIX files from historical private releases are **unsupported archives**; they are not trusted installers and should not be sideloaded. Download the Windows portable ZIP only from verified [public GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.16). SHA-256 is an integrity check, not publisher authentication. Keep SmartScreen and enterprise protections enabled.
+Microsoft Store/MSIX distribution is **discontinued**, and no new MSIX files are generated or published. Older unsigned MSIX files from historical private releases are **unsupported archives**; they are not trusted installers and should not be sideloaded. Download the Windows portable ZIP only from verified [public GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18). SHA-256 is an integrity check, not publisher authentication. Keep SmartScreen and enterprise protections enabled.
 
 ## Network reference catalogue and offline local import
 
-The [public CSV catalogue](data/network/network-flows.csv) contains vendor-referenced network destinations, **not** a fully verified firewall allowlist. GitHub Actions validates its CSV schema, not the trustworthiness of every destination. Version 1.1.5 authenticates and can automatically synchronize the signed v9 CSV catalogue from public GitHub on launch (at most once every 24 hours) or explicit refresh, and retains the last verified copy on failure. Manual CSV import remains user-approved and unsigned.
+The [public CSV catalogue](data/network/network-flows.csv) contains vendor-referenced network destinations, **not** a fully verified firewall allowlist. GitHub Actions validates its CSV schema, not the trustworthiness of every destination. Current compatible clients authenticate and can automatically synchronize the signed v11 CSV catalogue from public GitHub on launch (at most once every 24 hours) or explicit refresh, and retains the last verified copy on failure. Manual CSV import remains user-approved and unsigned.
 
 [Merged source PR #25](https://github.com/ivanboi/MDM-SYSTEM-CHECK/pull/25) implements user-selected CSV files originally in the Android 1.1.0 (build 35) APK and explicit confirmation before locally overriding selected device/MDM categories. A locally imported file is **not signed/authenticated**: importing untrusted destinations could trigger probes to an attacker-controlled host. Do not import CSVs from unknown sources. The released synchronizer verifies the manifest's Ed25519 signature, CSV SHA-256 and schema, and retains offline rollback. Older app versions may not support all current catalogue categories; update to the latest app release for current profile support.
 
@@ -34,7 +36,7 @@ OVH is reserved for the optional Android Play Integrity verifier. Diagnostic his
 
 **Never disclose a vulnerability, exploit, secret, or confidential configuration in a public issue.**
 
-Use **Security → Report a vulnerability** in this repository **if private vulnerability reporting is enabled**. Otherwise, contact the maintainer through an established private channel. If no confidential channel is available, do not publish technical details in public issues.
+Private vulnerability reporting was not enabled at the 15 December 2026 review. If it is enabled in the future, use **Security → Report a vulnerability**. Until then, contact the maintainer through an established private channel. If no confidential channel is available, do not publish technical details in public issues.
 
 Include the application and Android versions, reproduction scenario, impact, and prerequisites, with secrets and personal data redacted. No guaranteed response or remediation timeline is offered.
 
@@ -80,3 +82,7 @@ The signed Android 1.1.7 (43) candidate scored 71/100 (grade A, low risk) in Mob
 The remaining static findings require contextual review: AndroidX ProfileInstallReceiver is guarded by the platform DUMP permission; ordinary third-party applications cannot normally obtain it. The application-owned Play Integrity request identifier uses SecureRandom. CSV sharing uses app-owned temporary directories with cleanup of old shares; explicit exports use the system document picker. The source now additionally validates native CSV filenames and MIME types and returns a generic verification failure message; these changes are included in the signed 1.1.8 APK. Clipboard, dependency logging, obfuscated RNG and storage call sites, and native library hardening remain under review. The four reported numeric secret candidates match public Ed25519 constants, not private credentials; binary provenance remains to be verified. Static behavior matches for SMS and contacts do not establish actual access; the candidate declares no corresponding permissions.
 
 This assessment is not a penetration-test certification or proof of absence of vulnerabilities. Android 17 and Linux functional acceptance remain pending. The Android 1.1.7 candidate is not confirmed as published to Google Play. No active OVH API testing was performed.
+
+## Release and catalogue integrity
+
+The [public catalogue validation](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49099068990) and [release manifest refresh](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49413521457) succeeded. The manifest lists distribution metadata; the APK signature and Linux signed checksum manifest provide stronger publisher-integrity evidence than an unsigned checksum alone. GitHub secret scanning and push protection were enabled and the secret-scanning dashboard showed zero open alerts on 15 December 2026. This is limited to detected and supported secret patterns, not proof of absence. Download only from the official release links and report suspicious assets privately. Never place production source, unpublished findings, tokens, private keys or personal information in public support issues or assets.
