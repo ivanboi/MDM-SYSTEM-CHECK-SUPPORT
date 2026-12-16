@@ -21,8 +21,51 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Scan Git history (redacted)
-        run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.24.2 git /repo --redact=100 --no-banner --log-opts="--all" --exit-code=1
+      - name: Scan Git history and summarize redacted findings
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/gitleaks-report"
+          # The raw findings never leave the runner: --redact hides secret
+          # values, and the published report contains only nonsensitive fields.
+          set +e
+          docker run --rm -v "$PWD:/repo:ro" -v "$RUNNER_TEMP/gitleaks-report:/reports" \
+            zricethezav/gitleaks:v8.24.2 git /repo \
+            --redact=100 --no-banner --log-opts="--all" \
+            --report-format json --report-path /reports/raw.json --exit-code 1
+          scan_status=$?
+          set -e
+          if [[ "$scan_status" -gt 1 ]]; then
+            echo "Gitleaks execution failed (exit code $scan_status)." >&2
+            exit "$scan_status"
+          fi
+          python3 - <<'PY'
+          import json, os, pathlib
+          p = pathlib.Path(os.environ["RUNNER_TEMP"]) / "gitleaks-report"
+          raw = p / "raw.json"
+          findings = json.loads(raw.read_text()) if raw.exists() else []
+          if not isinstance(findings, list):
+              raise SystemExit("Unexpected Gitleaks report schema")
+          allowed = ("RuleID", "Description", "File", "StartLine", "Commit")
+          report = [{key: finding.get(key) for key in allowed} for finding in findings]
+          (p / "triage.json").write_text(json.dumps(report, indent=2))
+          print(f"Gitleaks potential findings: {len(report)}")
+          for item in report:
+              print(json.dumps(item, ensure_ascii=True))
+          PY
+          rm -f "$RUNNER_TEMP/gitleaks-report/raw.json"
+          if [[ "$scan_status" -eq 1 ]]; then
+            echo "Gitleaks detected potential secrets; review triage.json before merging." >&2
+            exit 1
+          fi
+      - name: Upload metadata-only Gitleaks triage
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: gitleaks-triage-metadata
+          path: ${{ runner.temp }}/gitleaks-report/triage.json
+          if-no-files-found: warn
+          retention-days: 7
   trivy:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
