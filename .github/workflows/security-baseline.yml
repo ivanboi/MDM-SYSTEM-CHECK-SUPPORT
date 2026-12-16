@@ -46,7 +46,7 @@ jobs:
           findings = json.loads(raw.read_text()) if raw.exists() else []
           if not isinstance(findings, list):
               raise SystemExit("Unexpected Gitleaks report schema")
-          allowed = ("RuleID", "Description", "File", "StartLine", "Commit")
+          allowed = ("RuleID", "Description", "File", "StartLine", "Commit", "Fingerprint")
           report = [{key: finding.get(key) for key in allowed} for finding in findings]
           (p / "triage.json").write_text(json.dumps(report, indent=2))
           print(f"Gitleaks potential findings: {len(report)}")
