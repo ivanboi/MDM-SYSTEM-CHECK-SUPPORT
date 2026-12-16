@@ -37,3 +37,7 @@ Profiles test device-originated paths. Select common Android checks separately w
 Diagnostic history remains on the device unless the user exports or shares it. VirusTotal receives a file only after explicit user selection and confirmation in the app. Do not submit passwords, authentication tokens, serial numbers, IMEI, personal data or confidential network details in public issues. Report vulnerabilities privately according to [SECURITY.md](SECURITY.md). The catalogue validation and release-manifest checks have passed recently; they are not a full security audit.
 
 Historical changes are recorded in [CHANGELOG.md](CHANGELOG.md). The current status and remaining validation items are maintained in [PLATFORM_AND_CATALOG_STATUS.md](docs/PLATFORM_AND_CATALOG_STATUS.md).
+
+## Security automation
+
+See [SECURITY.md](SECURITY.md) for the CI baseline, branch governance status, reporting procedure and release limitations. Review security check results before merging or publishing; automated checks are not a certification.
