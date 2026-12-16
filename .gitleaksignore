@@ -1,0 +1,19 @@
+# Reviewed false positives from Gitleaks v8.24.2 (2026-12-16).
+# Each exact fingerprint was manually matched to public information in the
+# corresponding historical commit. Do not ignore a whole file or rule.
+# 1 public OpenPGP signing-subkey fingerprint; 12 public Samsung Knox
+# connectivity catalogue rows (documented endpoints, not credentials).
+# Review future additions independently: this file must not grow automatically.
+47689399ab23d2d2e3109b50d3f72f9116ee6e8c:security/README.md:generic-api-key:7
+9de1cb9ea916ae2d3d9bebb0cb176d60046d45e5:data/network/network-flows.csv:generic-api-key:401
+9de1cb9ea916ae2d3d9bebb0cb176d60046d45e5:data/network/network-flows.csv:generic-api-key:402
+4414fc58ffc814cd0cbc62625e0f27030f36b1be:data/network/network-flows-samsung-knox.csv:generic-api-key:17
+4414fc58ffc814cd0cbc62625e0f27030f36b1be:data/network/network-flows-samsung-knox.csv:generic-api-key:18
+8e76144d02aca68cb725eaafe400fd70cf9a24ed:data/network/network-flows.csv:generic-api-key:174
+8e76144d02aca68cb725eaafe400fd70cf9a24ed:data/network/network-flows.csv:generic-api-key:175
+89e2dbc382f24550674246d61f5021f4f89098a9:data/network/network-flows-v6.csv:generic-api-key:401
+89e2dbc382f24550674246d61f5021f4f89098a9:data/network/network-flows-v6.csv:generic-api-key:402
+ba8f3d3fc40c14fd072f23428011a5117b1b1449:data/network/network-flows-unified.csv:generic-api-key:401
+ba8f3d3fc40c14fd072f23428011a5117b1b1449:data/network/network-flows-unified.csv:generic-api-key:402
+acd387f799530df4752ab0a4c9c25a6441775726:data/network/network-flows.csv:generic-api-key:174
+acd387f799530df4752ab0a4c9c25a6441775726:data/network/network-flows.csv:generic-api-key:175

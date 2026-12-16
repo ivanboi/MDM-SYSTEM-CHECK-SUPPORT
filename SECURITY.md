@@ -86,3 +86,22 @@ This assessment is not a penetration-test certification or proof of absence of v
 ## Release and catalogue integrity
 
 The [public catalogue validation](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49099068990) and [release manifest refresh](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49413521457) succeeded. The manifest lists distribution metadata; the APK signature and Linux signed checksum manifest provide stronger publisher-integrity evidence than an unsigned checksum alone. GitHub secret scanning and push protection were enabled and the secret-scanning dashboard showed zero open alerts on 15 December 2026. This is limited to detected and supported secret patterns, not proof of absence. Download only from the official release links and report suspicious assets privately. Never place production source, unpublished findings, tokens, private keys or personal information in public support issues or assets.
+
+## CI and repository governance update — 16 December 2026
+
+The branch API reported `main` as unprotected. The existing Protect main ruleset is disabled. Detailed protection settings were inaccessible (HTTP 403). Before relying on enforcement, confirm branch settings in GitHub and require applicable passing CI, block force pushes and deletion. This change does not enable account-level security features or change repository visibility.
+
+The CI baseline uses separate Gitleaks history and Trivy dependency/configuration scans. The scans run on pull requests, pushes to main, a weekly schedule, or manual dispatch; jobs use read-only repository tokens, no persisted checkout credentials, and fail on detected secrets or HIGH/CRITICAL Trivy findings. Scanner container versions are explicit tags, not immutable image digests; verify provenance and pin reviewed digests before public production. Dependabot version checks are weekly for github-actions; minor/patch updates are grouped while major updates remain separate. CI execution/results must be independently verified; scanners only cover supported ecosystems and configurations. These are not ASVS/MASVS compliance or production deployment sign-off. The public catalogue and release-integrity controls remain separate; never publish private application source or findings. Commit and release evidence should be recorded after the checks complete.
+
+## Gitleaks historical finding triage — 16 December 2026
+
+The complete Git history scan with Gitleaks v8.24.2 initially flagged 13 `generic-api-key` matches. Every reported historical file/line was individually inspected against the specified commit; none represents an authentication credential or secret:
+
+| Category | Findings | Evidence | Classification |
+| --- | ---: | --- | --- |
+| Release-signing metadata | 1 | `security/README.md`, line 7 at commit `47689399`: OpenPGP **public signing-subkey fingerprint**, linked to the published public key. | False positive; not private signing material. |
+| Samsung Knox connectivity catalogue | 12 | `data/network/network-flows*.csv`, historical commits `9de1cb9`, `4414fc5`, `acd387f`, `8e76144`, `ba8f3d3`, `89e2dbc`: public Knox Mobile Enrollment authentication **service labels**, Samsung-owned hostnames, firewall endpoint ports and vendor documentation URLs. | False positives; endpoint references, not API keys. |
+
+Exactly 13 individual historical fingerprints are documented in [`.gitleaksignore`](.gitleaksignore); **no rule-wide or file-wide exemption** was added. Gitleaks still performs a full Git history scan on PRs and fails on any new or unreviewed finding. The workflow retains only a metadata-only triage report and removes its raw report before upload; it does not print or publish detected secret values. No production key was rotated and Git history was not rewritten because these matches were classified as non-secret public data. If a future scan finds new candidates, investigate them separately rather than extending an allowlist automatically.
+
+Reference: [GitHub Actions Gitleaks triage run](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/actions/runs/49765395533). Verify a subsequent full-history run returns successfully with the exact-fingerprint allowlist before treating this triage as CI-complete.
