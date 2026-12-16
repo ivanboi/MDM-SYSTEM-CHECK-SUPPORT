@@ -76,3 +76,45 @@ jobs:
           persist-credentials: false
       - name: Scan dependencies and supported configurations
         run: docker run --rm -v "$PWD:/repo:ro" aquasec/trivy:0.61.1 fs --scanners vuln,misconfig --severity HIGH,CRITICAL --exit-code 1 /repo
+
+  soc-evidence:
+    name: SOC evidence (metadata only)
+    needs: [gitleaks, trivy]
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Generate allowlisted security check evidence
+        env:
+          RESULT_0: ${{ needs.gitleaks.result }}
+          RESULT_1: ${{ needs.trivy.result }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, pathlib
+          checks = {
+              "gitleaks": os.environ["RESULT_0"],
+              "trivy": os.environ["RESULT_1"],
+          }
+          if not all(status in {"success", "failure", "cancelled", "skipped"} for status in checks.values()):
+              raise SystemExit("Unexpected check outcome")
+          event = {
+              "schema": "ivanboi.security-check.v1",
+              "source": "baseline",
+              "repository": os.environ["GITHUB_REPOSITORY"],
+              "run_id": os.environ["GITHUB_RUN_ID"],
+              "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+              "sha": os.environ["GITHUB_SHA"],
+              "trigger": os.environ["GITHUB_EVENT_NAME"],
+              "observed_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "checks": checks,
+          }
+          pathlib.Path("soc-evidence.json").write_text(json.dumps(event, sort_keys=True) + "\n", encoding="utf-8")
+          PY
+      - name: Retain evidence in GitHub only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: soc-evidence-baseline-${{ github.run_attempt }}
+          path: soc-evidence.json
+          retention-days: 7
+          if-no-files-found: error
