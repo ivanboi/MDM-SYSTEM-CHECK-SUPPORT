@@ -12,7 +12,7 @@ MDM SystemCheck for Windows is distributed as an x64 portable ZIP. MSIX and Micr
 1. Download the ZIP and checksum from the official GitHub release.
 2. Extract all files to a folder. Keep the DLLs and `data` directory beside the executable.
 3. Run `mdm_system_check.exe`; administrator privileges are not required.
-4. To update, download the latest ZIP and extract it to a new folder. In-app updates are not available.
+4. To update, use **About → Check for updates** to find the newest published ZIP. Download it, verify the checksum and extract it into a new folder; installation remains manual.
 
 ## Export reports
 
