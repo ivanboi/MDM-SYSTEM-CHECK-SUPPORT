@@ -1,0 +1,30 @@
+name: Prune obsolete public releases (allowlisted)
+on:
+  workflow_dispatch:
+    inputs:
+      execute:
+        description: 'Delete the 4 explicitly obsolete releases and their tags (unchecked = dry run)'
+        type: boolean
+        default: false
+        required: true
+permissions:
+  contents: read
+jobs:
+  prune:
+    if: github.repository == 'ivanboi/MDM-SYSTEM-CHECK-SUPPORT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate release-manifest integrity and retention allowlist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/prune_obsolete_releases.py
+      - name: Delete only verified obsolete releases
+        if: inputs.execute == true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/prune_obsolete_releases.py --execute

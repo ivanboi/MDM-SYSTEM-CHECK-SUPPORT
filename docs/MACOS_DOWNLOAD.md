@@ -26,6 +26,6 @@ cat SHA256SUMS-macos.txt
 
 ## Scope
 
-Diagnostics run on this Mac and do not assess remote devices or MDM enrollment. Google Play Integrity and VirusTotal file selection are Android-only. In-app automatic updates are not implemented.
+Diagnostics run on this Mac and do not assess remote devices or MDM enrollment. Google Play Integrity and VirusTotal file selection are Android-only. **About → Check for updates** can find and open the latest package download; the app does not install updates automatically.
 
 [Windows installation](WINDOWS_DOWNLOAD.md) · [Platform and catalogue status](PLATFORM_AND_CATALOG_STATUS.md)
