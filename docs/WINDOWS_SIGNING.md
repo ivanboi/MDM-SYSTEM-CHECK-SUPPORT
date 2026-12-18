@@ -4,7 +4,7 @@ _Last reviewed: 11 December 2026._
 
 ## Current download
 
-The official [Windows 1.1.18 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18) is **not Authenticode-signed**. The published `SHA256SUMS-windows.txt` lets you check that your downloaded archive matches the release, but SHA-256 alone does not prove who published or built the application.
+The official [Windows 1.1.19 portable ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19) is **not Authenticode-signed**. The published `SHA256SUMS-windows.txt` lets you check that your downloaded archive matches the release, but SHA-256 alone does not prove who published or built the application.
 
 Windows SmartScreen, antivirus, and corporate policies may block unsigned executables. Do **not** disable your security protections to run MDM SystemCheck. If you are using a managed device, ask your IT administrator before proceeding.
 

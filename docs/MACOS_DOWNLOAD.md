@@ -4,7 +4,7 @@ MDM SystemCheck for macOS is distributed as a ZIP containing the complete `MDM S
 
 ## Download
 
-- [Current stable macOS release — 1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.18)
+- [Current stable macOS release — 1.1.19+57](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.19)
 - Assets: `MDM-SystemCheck-macOS.zip` and `SHA256SUMS-macos.txt`
 
 ## Install and run

@@ -1,8 +1,8 @@
 # Security Policy — MDM SystemCheck
 
-## Security status — 15 December 2026
+## Security status — 18 December 2026
 
-All four public GitHub platforms are at **1.1.18+56**, as listed in the [public release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json). Android APK is signed; Windows portable ZIP is unsigned; macOS ZIP is not Developer ID signed or notarized; Linux has a detached OpenPGP signature for its checksum manifest. Google Play 1.1.18 (code 56) was under closed-testing review on 14 December according to the recorded project status; public production rollout was not confirmed. Android 12 remains the minimum. The active independent signed catalogue is v11 (520 flows across 17 categories).
+Current verified public GitHub downloads: Android signed APK **1.1.18+56**; Windows, macOS and Linux **1.1.19+57**. Consult the [live release manifest](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/blob/main/releases.json) for authoritative assets and hashes. The 1.1.19+57 Android AAB was built privately; publishing it to Google Play is separate and is not established by CI. Windows remains unsigned, macOS is not Developer ID signed/notarized, and the Linux checksum manifest has a detached OpenPGP signature. Android 12 is the minimum. The independent signed catalogue is v11 (520 flows across 17 categories).
 
 The maintainer's release records show Android signature verification, analysis, tests and MobSF scan execution passed for the signed APK and AAB. Recent automated source and dependency checks and public catalogue validation completed successfully. These checks do not establish that the released software is vulnerability-free; latest MobSF finding triage, Android 17 and desktop runtime acceptance, and active OVH verifier assessment remain pending. See [current platform and catalogue status](docs/PLATFORM_AND_CATALOG_STATUS.md).
 
@@ -12,17 +12,17 @@ Security fixes target the [latest stable Android release](https://github.com/iva
 
 ## macOS desktop security
 
-The macOS ZIP is **not** Apple Developer ID signed or notarized. Gatekeeper, XProtect and managed-device policies should remain enabled. The build sandbox requests only network-client/server functions for diagnostics and read/write access to files explicitly selected through the native picker. There is no Apple Store publication. See [macOS installation and security guidance](docs/MACOS_DOWNLOAD.md). The public macOS 1.1.18 ZIP and checksum are listed in GitHub Releases.
+The macOS ZIP is **not** Apple Developer ID signed or notarized. Gatekeeper, XProtect and managed-device policies should remain enabled. The build sandbox requests only network-client/server functions for diagnostics and read/write access to files explicitly selected through the native picker. There is no Apple Store publication. See [macOS installation and security guidance](docs/MACOS_DOWNLOAD.md). The public macOS 1.1.19 ZIP and checksum are listed in GitHub Releases.
 
 ## Windows portable ZIP distribution security
 
-Windows 1.1.18 is **unsigned**. See [Windows signing and verification](docs/WINDOWS_SIGNING.md) for trusted signing options and current limitations.
+Windows 1.1.19 is **unsigned**. See [Windows signing and verification](docs/WINDOWS_SIGNING.md) for trusted signing options and current limitations.
 
-The official Windows x64 release uses a portable ZIP available from this public repository's [Windows GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18). It is **not code signed** and has not passed Microsoft Store certification. Download only from this repository, validate the accompanying SHA-256 checksum and keep Windows SmartScreen, antivirus and enterprise protections enabled. SHA-256 is an integrity check, not proof of publisher identity. Windows may warn or block unsigned apps; enterprise-managed devices may prohibit running them entirely.
+The official Windows x64 release uses a portable ZIP available from this public repository's [Windows GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19). It is **not code signed** and has not passed Microsoft Store certification. Download only from this repository, validate the accompanying SHA-256 checksum and keep Windows SmartScreen, antivirus and enterprise protections enabled. SHA-256 is an integrity check, not proof of publisher identity. Windows may warn or block unsigned apps; enterprise-managed devices may prohibit running them entirely.
 
 ## Retired Windows MSIX packages
 
-Microsoft Store/MSIX distribution is **discontinued**, and no new MSIX files are generated or published. Older unsigned MSIX files from historical private releases are **unsupported archives**; they are not trusted installers and should not be sideloaded. Download the Windows portable ZIP only from verified [public GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18). SHA-256 is an integrity check, not publisher authentication. Keep SmartScreen and enterprise protections enabled.
+Microsoft Store/MSIX distribution is **discontinued**, and no new MSIX files are generated or published. Older unsigned MSIX files from historical private releases are **unsupported archives**; they are not trusted installers and should not be sideloaded. Download the Windows portable ZIP only from verified [public GitHub Releases](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19). SHA-256 is an integrity check, not publisher authentication. Keep SmartScreen and enterprise protections enabled.
 
 ## Network reference catalogue and offline local import
 

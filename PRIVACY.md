@@ -8,19 +8,19 @@ This policy describes how MDM SystemCheck handles data on Android, Windows, macO
 
 ## Platform distribution status
 
-Current public downloads are Android APK 1.1.14+52, Windows ZIP 1.1.16+54, macOS ZIP 1.1.16+54 and Linux packages 1.1.16+54. The latest Android production AAB is 1.1.17+55; it was uploaded to Play Console per maintainer, while processing and rollout remain unconfirmed. See the [current release status](docs/PLATFORM_AND_CATALOG_STATUS.md).
+Current verified public GitHub downloads are Android APK **1.1.18+56** and Windows, macOS and Linux **1.1.19+57**. The private Android 1.1.19+57 AAB build does not by itself establish Google Play publication. See [the verified release manifest](releases.json) and [platform status](docs/PLATFORM_AND_CATALOG_STATUS.md).
 
 Windows is unsigned and distributed without MSIX or Microsoft Store. macOS is not Developer ID signed or notarized. GitHub receives ordinary download-request metadata; the application does not automatically transmit diagnostic results to GitHub or the OVH verifier.
 
 ## Public network catalogue and offline import
 
-An [Ed25519-signed v9 network catalogue](data/network/README.md) (522 entries, 18 categories) is published on GitHub. Version 1.1.6 automatically checks this public catalogue over HTTPS on launch (at most once every 24 hours), or when you explicitly request an update. The application verifies the manifest signature, file hash and CSV schema and caches the last valid version. GitHub and network intermediaries may observe the usual download-request metadata, including the source IP and time; catalogue downloads do not contain diagnostic reports, device identifiers or settings. Subsequent diagnostic probes use the destinations in the verified active catalogue.
+An [Ed25519-signed v11 network catalogue](data/network/README.md) (520 entries, 17 categories) is published on GitHub. Version 1.1.6 automatically checks this public catalogue over HTTPS on launch (at most once every 24 hours), or when you explicitly request an update. The application verifies the manifest signature, file hash and CSV schema and caches the last valid version. GitHub and network intermediaries may observe the usual download-request metadata, including the source IP and time; catalogue downloads do not contain diagnostic reports, device identifiers or settings. Subsequent diagnostic probes use the destinations in the verified active catalogue.
 
 Manual CSV import was introduced in Android 1.1.0 (build 35) and remains available in 1.1.5 ([merged PR #25](https://github.com/ivanboi/MDM-SYSTEM-CHECK/pull/25)) and its signed GitHub APK is publicly available. This feature is designed to select a file from device storage, validate the fields, explicitly confirm activation, and retain the active copy locally. Importing a file itself would not upload its contents to GitHub, OVH, or another server. Running diagnostics against imported destinations would send the usual DNS/TCP/HTTP(S)/UDP network requests to those destinations, potentially revealing source IP and connection metadata.
 
 The automatic catalogue downloader is implemented in 1.1.5 and later. It retrieves public CSV and signed manifest metadata from GitHub only; the application does not upload local diagnostics to the catalogue service. Manual overrides remain unsigned and require explicit user approval.
 
-Windows and macOS 1.1.13 are distributed publicly as ZIP files. Linux 1.1.13 is distributed as AppImage, DEB and TAR.GZ; latest-package runtime acceptance remains pending. On Windows, macOS and Linux, VirusTotal opens in the default system browser. The embedded VirusTotal WebView and Google Play Integrity remain Android-only.
+Current Windows and macOS distributions are portable ZIPs; Linux provides AppImage, DEB and TAR.GZ. Refer to the [release manifest](releases.json) instead of historical version labels; latest-package runtime acceptance remains pending. On Windows, macOS and Linux, VirusTotal opens in the default system browser. The embedded VirusTotal WebView and Google Play Integrity remain Android-only.
 
 ## What reaches a server
 
@@ -49,7 +49,7 @@ The app displays the integrity result on the check screen. This flow is used for
 
 ## Optional file scanning with VirusTotal
 
-The latest public stable Android GitHub APK 1.1.11+49 is signed. Android 1.1.13+51 test APKs and production AABs are built privately; the AAB requires manual Play Console submission, and rollout is not confirmed. The GitHub APK (version 1.0.7 and later) and the Google Play build (version 1.0.8 and later) include **Scan with VirusTotal**, which opens the official VirusTotal website in an embedded Android WebView. When that page requests a file, MDM SystemCheck opens the Android document picker and hands the page a temporary read reference to the file you select. The app does not copy the file or save the selection in its diagnostic history. The VirusTotal page handles any submission, account sign-in and report. Browser and WebView sessions are separate. **Open in browser** opens the site in your browser if sign-in or a browser fallback is needed. The app does not request a VirusTotal API key or send file data to the developer, OVH verifier, or GitHub.
+The verified public Android GitHub APK 1.1.18+56 is signed. Android 1.1.19+57 APK/AAB CI artifacts are private; Google Play submission and rollout are independent and must be confirmed in Play Console. The GitHub APK (version 1.0.7 and later) and the Google Play build (version 1.0.8 and later) include **Scan with VirusTotal**, which opens the official VirusTotal website in an embedded Android WebView. When that page requests a file, MDM SystemCheck opens the Android document picker and hands the page a temporary read reference to the file you select. The app does not copy the file or save the selection in its diagnostic history. The VirusTotal page handles any submission, account sign-in and report. Browser and WebView sessions are separate. **Open in browser** opens the site in your browser if sign-in or a browser fallback is needed. The app does not request a VirusTotal API key or send file data to the developer, OVH verifier, or GitHub.
 
 ### Version 1.0.6
 
