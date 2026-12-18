@@ -8,7 +8,7 @@ This policy describes how MDM SystemCheck handles data on Android, Windows, macO
 
 ## Platform distribution status
 
-Current verified public GitHub downloads are Android APK **1.1.18+56** and Windows, macOS and Linux **1.1.19+57**. The private Android 1.1.19+57 AAB build does not by itself establish Google Play publication. See [the verified release manifest](releases.json) and [platform status](docs/PLATFORM_AND_CATALOG_STATUS.md).
+Current verified public GitHub downloads are Android APK **1.1.18+56** and Windows, macOS and Linux **1.1.19+57**. Google Play publication of Android 1.1.19+57 was confirmed by the maintainer on 18 December 2026. See [the verified release manifest](releases.json) and [platform status](docs/PLATFORM_AND_CATALOG_STATUS.md).
 
 Windows is unsigned and distributed without MSIX or Microsoft Store. macOS is not Developer ID signed or notarized. GitHub receives ordinary download-request metadata; the application does not automatically transmit diagnostic results to GitHub or the OVH verifier.
 
@@ -49,7 +49,7 @@ The app displays the integrity result on the check screen. This flow is used for
 
 ## Optional file scanning with VirusTotal
 
-The verified public Android GitHub APK 1.1.18+56 is signed. Android 1.1.19+57 APK/AAB CI artifacts are private; Google Play submission and rollout are independent and must be confirmed in Play Console. The GitHub APK (version 1.0.7 and later) and the Google Play build (version 1.0.8 and later) include **Scan with VirusTotal**, which opens the official VirusTotal website in an embedded Android WebView. When that page requests a file, MDM SystemCheck opens the Android document picker and hands the page a temporary read reference to the file you select. The app does not copy the file or save the selection in its diagnostic history. The VirusTotal page handles any submission, account sign-in and report. Browser and WebView sessions are separate. **Open in browser** opens the site in your browser if sign-in or a browser fallback is needed. The app does not request a VirusTotal API key or send file data to the developer, OVH verifier, or GitHub.
+The verified public Android GitHub APK 1.1.18+56 is signed. Android 1.1.19+57 APK/AAB CI artifacts are private; Google Play publication of 1.1.19+57 was confirmed by the maintainer on 18 December 2026. The GitHub APK (version 1.0.7 and later) and the Google Play build (version 1.0.8 and later) include **Scan with VirusTotal**, which opens the official VirusTotal website in an embedded Android WebView. When that page requests a file, MDM SystemCheck opens the Android document picker and hands the page a temporary read reference to the file you select. The app does not copy the file or save the selection in its diagnostic history. The VirusTotal page handles any submission, account sign-in and report. Browser and WebView sessions are separate. **Open in browser** opens the site in your browser if sign-in or a browser fallback is needed. The app does not request a VirusTotal API key or send file data to the developer, OVH verifier, or GitHub.
 
 ### Version 1.0.6
 

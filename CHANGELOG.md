@@ -2,7 +2,7 @@
 
 - Published Windows, macOS and Linux stable 1.1.19+57 assets with SHA-256 files; Linux includes signed checksum metadata.
 - The application displays the GitHub-account requirement and cautions users not to disclose personal data, credentials or confidential network information in public issues.
-- Android 1.1.19+57 APK/AAB builds completed in private Release Manager CI; the public GitHub Android APK remains 1.1.18+56. Google Play review, track and rollout must be verified separately.
+- Android 1.1.19+57 APK/AAB builds completed in private Release Manager CI; the public GitHub Android APK remains 1.1.18+56. Google Play publication of 1.1.19+57 was confirmed by the maintainer on 18 December 2026; rollout coverage was not independently checked.
 - The public `releases.json` manifest lists verified published assets. The protected-main refresh workflow updates the manifest through a pull request instead of a direct push; future automated PR creation may depend on Actions permissions.
 - Historical entries below describe the release state **at their original dates**, not current distribution.
 
