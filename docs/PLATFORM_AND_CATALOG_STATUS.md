@@ -1,19 +1,19 @@
 # Platform and signed catalogue status
 
-_Last reviewed: 15 December 2026._
+_Last reviewed: 18 December 2026. Public release metadata: [releases.json](../releases.json)._
 
 ## Current stable releases
 
 | Platform | Version | Package |
 | --- | --- | --- |
 | Android | [1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.18) | Signed APK |
-| Windows | [1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18) | Portable x64 ZIP; unsigned |
-| macOS | [1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.18) | ZIP; not notarized or Developer ID signed |
-| Linux | [1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.18) | AppImage, DEB, TAR.GZ; signed checksum manifest |
+| Windows | [1.1.19+57](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19) | Portable x64 ZIP; unsigned |
+| macOS | [1.1.19+57](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.19) | ZIP; not notarized or Developer ID signed |
+| Linux | [1.1.19+57](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.19) | AppImage, DEB, TAR.GZ; signed checksum manifest |
 
-Release Manager #17 built the signed 1.1.18+56 Android bundle and completed the MobSF scan. On 14 December 2026, Google Play Console showed version 1.1.18 (code 56) under review for closed testing. Public production was inactive.
+Release Manager [#18](https://github.com/ivanboi/MDM-SYSTEM-CHECK/actions/runs/50302847480) built Android 1.1.19+57 private APK/AAB artifacts and published the three desktop channels. The public Android GitHub APK remains 1.1.18+56. Do not infer Google Play closed-testing or production rollout from GitHub CI.
 
-Desktop 1.1.18 releases are published. Linux Mint testing was performed on an earlier build; acceptance of the latest desktop packages remains pending. Android 17 runtime acceptance and detailed review of the latest MobSF findings remain pending.
+Desktop 1.1.19+57 releases are published. Linux Mint testing was performed on an earlier build; acceptance of the latest desktop packages remains pending. Android 17 runtime acceptance and detailed review of the latest MobSF findings remain pending.
 
 ## Active signed network catalogue
 
@@ -27,4 +27,4 @@ Connectivity does not prove service authentication, MDM enrollment, push deliver
 
 Windows MSIX and Microsoft Store distribution are discontinued. macOS packages are not Developer ID signed or notarized. Use only the package and checksum assets attached to the current release.
 
-See the [security policy](../SECURITY.md) for confidential reporting, release authenticity and assessment limitations. The latest public catalogue validation on 13 December and manifest refresh on 14 December completed successfully; neither establishes vulnerability-free binaries.
+See the [security policy](../SECURITY.md) for confidential reporting, release authenticity and assessment limitations. The latest public catalogue validation on 13 December and manifest refresh on 18 December completed successfully; neither establishes vulnerability-free binaries.

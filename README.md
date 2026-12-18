@@ -2,16 +2,16 @@
 
 MDM SystemCheck checks network connectivity from the device running the app. It supports Android, Windows, macOS and Linux. Results do not prove MDM enrollment, server authentication, push delivery, firmware availability or remote device compliance.
 
-## Current stable downloads — 15 December 2026
+## Current stable downloads — 18 December 2026
 
 | Platform | Version | Download |
 | --- | --- | --- |
 | Android | 1.1.18+56 | [Signed APK release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.18) |
-| Windows | 1.1.18+56 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.18) |
-| macOS | 1.1.18+56 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.18) |
-| Linux | 1.1.18+56 | [AppImage, DEB and TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.18) |
+| Windows | 1.1.19+57 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19$5
+| macOS | 1.1.19+57 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.19$5
+| Linux | 1.1.19+57 | [AppImage, DEB and TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.19$5
 
-Use the [release manifest](releases.json) for the current asset URLs and checksums. Google Play availability depends on your account and release track. A GitHub release does not confirm a Play rollout.
+Use the [verified release manifest](releases.json) as the authoritative source for current public asset URLs, version/build numbers and checksums. Android GitHub APK remains **1.1.18+56**; the **1.1.19+57** Android source/AAB build is separate from public APK or Google Play rollout. Google Play availability depends on your account and release track. A GitHub release does not confirm a Play rollout.
 
 In **About**, Android users can open Google Play. On Windows, macOS and Linux, select **Check for updates** to find a newer stable package. Verify the download, close the app and install it manually.
 
