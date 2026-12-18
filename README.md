@@ -7,9 +7,9 @@ MDM SystemCheck checks network connectivity from the device running the app. It 
 | Platform | Version | Download |
 | --- | --- | --- |
 | Android | 1.1.18+56 | [Signed APK release](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.18) |
-| Windows | 1.1.19+57 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19$5
-| macOS | 1.1.19+57 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.19$5
-| Linux | 1.1.19+57 | [AppImage, DEB and TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.19$5
+| Windows | 1.1.19+57 | [Portable x64 ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19) |
+| macOS | 1.1.19+57 | [Portable app ZIP](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.19) |
+| Linux | 1.1.19+57 | [AppImage, DEB and TAR.GZ](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.19) |
 
 Use the [verified release manifest](releases.json) as the authoritative source for current public asset URLs, version/build numbers and checksums. Android GitHub APK remains **1.1.18+56**; the **1.1.19+57** Android source/AAB build is separate from public APK or Google Play rollout. Google Play availability depends on your account and release track. A GitHub release does not confirm a Play rollout.
 
