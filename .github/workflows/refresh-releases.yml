@@ -12,6 +12,7 @@ on:
     - cron: '23 5 * * *'
 permissions:
   contents: write
+  pull-requests: write
 concurrency:
   group: public-release-manifest
   cancel-in-progress: false
@@ -27,11 +28,28 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/refresh_releases.py
-      - name: Commit only manifest changes
+      - name: Open or update manifest pull request
+        if: ${{ github.event_name != 'pull_request' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          git diff --quiet -- releases.json && exit 0
+          set -euo pipefail
+          if git diff --quiet -- releases.json; then
+            echo 'Manifest already up to date.'
+            exit 0
+          fi
+          branch=automation/refresh-public-releases
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin main
+          git checkout -B "$branch" origin/main
           git add releases.json
           git commit -m 'Refresh verified public release manifest'
-          git push origin HEAD:main
+          git push --force-with-lease origin "HEAD:refs/heads/$branch"
+          existing="$(gh pr list --head "$branch" --base main --state open --json number --jq '.[0].number // empty')"
+          if [[ -z "$existing" ]]; then
+            gh pr create --base main --head "$branch" --title 'Refresh verified public release manifest' --body 'Automated verified release metadata update. Requires CI checks and review/merge under protected main.'
+          else
+            echo "Updated manifest PR #$existing"
+          fi
