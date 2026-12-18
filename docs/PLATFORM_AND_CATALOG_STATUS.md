@@ -7,11 +7,12 @@ _Last reviewed: 18 December 2026. Public release metadata: [releases.json](../re
 | Platform | Version | Package |
 | --- | --- | --- |
 | Android | [1.1.18+56](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/v1.1.18) | Signed APK |
+| Android (Google Play) | [1.1.19+57](https://play.google.com/store/apps/details?id=com.ivanboi.mdmsystemcheck) | Published (maintainer-confirmed) |
 | Windows | [1.1.19+57](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/windows-v1.1.19) | Portable x64 ZIP; unsigned |
 | macOS | [1.1.19+57](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/macos-v1.1.19) | ZIP; not notarized or Developer ID signed |
 | Linux | [1.1.19+57](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/releases/tag/linux-v1.1.19) | AppImage, DEB, TAR.GZ; signed checksum manifest |
 
-Release Manager [#18](https://github.com/ivanboi/MDM-SYSTEM-CHECK/actions/runs/50302847480) built Android 1.1.19+57 private APK/AAB artifacts and published the three desktop channels. The public Android GitHub APK remains 1.1.18+56. Do not infer Google Play closed-testing or production rollout from GitHub CI.
+Release Manager [#18](https://github.com/ivanboi/MDM-SYSTEM-CHECK/actions/runs/50302847480) built Android 1.1.19+57 private APK/AAB artifacts and published the three desktop channels. The public Android GitHub APK remains 1.1.18+56. Google Play publication of 1.1.19+57 was confirmed by the maintainer on 18 December 2026; track and rollout coverage were not independently checked.
 
 Desktop 1.1.19+57 releases are published. Linux Mint testing was performed on an earlier build; acceptance of the latest desktop packages remains pending. Android 17 runtime acceptance and detailed review of the latest MobSF findings remain pending.
 

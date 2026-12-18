@@ -4,7 +4,7 @@
 
 | Platform | Stable tag | Package policy |
 | --- | --- | --- |
-| Android APK | `v1.1.18` | Signed public APK; Android 1.1.19+57 AAB is a private build and has a separate Google Play release process. |
+| Android APK | `v1.1.18` | Signed public APK; Google Play 1.1.19+57 is published (maintainer-confirmed); the signed AAB is kept privately. |
 | Windows | `windows-v1.1.19` | Portable x64 ZIP and SHA-256 manifest. |
 | macOS | `macos-v1.1.19` | App ZIP and SHA-256 manifest; not notarized. |
 | Linux | `linux-v1.1.19` | AppImage, DEB, TAR.GZ, SHA-256 manifest, OpenPGP signature and public key. |
