@@ -77,7 +77,7 @@ Version 1.0.5 of the GitHub APK includes **File Reputation**. It uses the API ke
 
 - **Save to device** writes a CSV to the location you choose in the Android file picker. If you select a cloud-backed location, that provider may receive the file.
 - **Share** creates a temporary CSV on the device and passes it to the app or service you select through Android's share sheet. The chosen service and recipients may retain copies.
-- **Report an issue** opens GitHub in your browser. The app does not attach a diagnostic report. Information you submit to a public issue is visible to others and handled under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Remove sensitive data and internal network details before posting or sharing.
+- **Report an issue** opens GitHub in your browser. A GitHub account is required to submit an issue or feature request; viewing the public repository does not require an account. No separate support form or support-data storage is provided on the project website. The app does not attach a diagnostic report. Information you submit to a public issue is visible to others and handled under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Remove sensitive data and internal network details before posting or sharing.
 
 ## Retention and deletion
 
