@@ -34,6 +34,8 @@ Profiles test device-originated paths. Select common Android checks separately w
 
 ## Privacy and support
 
+[Report an issue (GitHub account required)](https://github.com/ivanboi/MDM-SYSTEM-CHECK-SUPPORT/issues/new/choose). A GitHub account is required to submit an issue or feature request. Issues are public; do not include personal data, credentials or confidential network information. Report vulnerabilities privately as described in the security policy.
+
 Diagnostic history remains on the device unless the user exports or shares it. VirusTotal receives a file only after explicit user selection and confirmation in the app. Do not submit passwords, authentication tokens, serial numbers, IMEI, personal data or confidential network details in public issues. Report vulnerabilities privately according to [SECURITY.md](SECURITY.md). The catalogue validation and release-manifest checks have passed recently; they are not a full security audit.
 
 Historical changes are recorded in [CHANGELOG.md](CHANGELOG.md). The current status and remaining validation items are maintained in [PLATFORM_AND_CATALOG_STATUS.md](docs/PLATFORM_AND_CATALOG_STATUS.md).
