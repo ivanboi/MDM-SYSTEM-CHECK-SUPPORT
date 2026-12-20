@@ -118,3 +118,9 @@ jobs:
           path: soc-evidence.json
           retention-days: 7
           if-no-files-found: error
+      - name: Summarize security checks (metadata only)
+        if: always()
+        run: |
+          printf '%s\n' '### Security checks' >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' 'gitleaks: ${{ needs.gitleaks.result }}' >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' 'trivy: ${{ needs.trivy.result }}' >> "$GITHUB_STEP_SUMMARY"
