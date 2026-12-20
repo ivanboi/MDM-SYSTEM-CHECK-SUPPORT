@@ -1,7 +1,6 @@
 # Agent instructions
-- Start with docs/REPOSITORY_MAP.md and docs/CI-OPTIMIZATION.md only when relevant; SECURITY.md for security changes.
-- Read changed paths and targeted diffs before source. Use `git diff --name-status origin/main...HEAD` or the GitHub compare API. Do not load generated files, binaries, lockfiles, or full histories unless specifically needed.
-- Read job/check metadata before logs; retrieve only failed steps and redact secrets. Do not poll, rerun repeatedly, or trigger CI solely for status.
-- Preserve required main checks (gitleaks, trivy), security scanners and release safeguards. Never bypass branch protection.
-- Verify included credit before triggering private CI, including PR creation, pushes and reruns. If unknown or exhausted, prepare changes without opening a PR. No paid budget changes, deployment or store publication.
-- Run relevant local tests first. Report files changed, test evidence, unverified items and next steps. Update the map only when its facts change.
+- Read only the relevant section of docs/REPOSITORY_MAP.md, docs/CI-OPTIMIZATION.md or SECURITY.md. Start with changed paths and targeted diffs (`git diff --name-status origin/main...HEAD` or GitHub compare API); avoid full histories, generated files and lockfiles unless needed.
+- Read current revision and check/job metadata once; use failed job/step IDs first. Retrieve only relevant log lines, review and redact before sharing; do not poll or rerun solely for status.
+- Preserve required main checks (gitleaks, trivy), scanners, release safeguards and protected branches. No bypass, budget change, VPS deployment or store publication.
+- Before a private CI-triggering operation, verify included compute, unbilled queued/running jobs account-wide, worst-case new jobs/retries and included storage. Unknown or exhausted: do not trigger CI. Prepare non-triggering branch changes only.
+- Run relevant local tests first; report exact evidence and blockers. Keep the map current, not a duplicate status log.
